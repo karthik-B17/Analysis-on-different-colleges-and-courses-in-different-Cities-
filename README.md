@@ -1,0 +1,1 @@
+To run the Project First Visit the website By opening the Scrapping_source.ipynb file that can help you to scrape the Data and once scrapped store the data in scrapped.csv file later for EDA run the EDA_source.csv to view the detailed analytics and finally use the ppt uploaded to understand the complete project 
