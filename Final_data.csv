@@ -1,0 +1,956 @@
+,Unnamed: 0,College_name,City_name,Address,Established,Degree_name,Subjects,Duration
+0,0,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['history', 'economics', 'political science']",3.0
+1,1,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,M.A.,['economics'],2.0
+2,2,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,M.A.,['english'],2.0
+3,3,AIMS Institutes,Bangalore,"1st cross, 1st stage, Peenya",1994.0,B.A.,"['performing arts - music', 'dance & drama']",3.0
+4,4,AIMS Institutes,Bangalore,"1st cross, 1st stage, Peenya",1994.0,B.A.,"['psychology', 'economics', 'sociology']",3.0
+5,5,Center for Management Studies (Jain University) - CMS,Bangalore,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,M.A.,['economics'],2.0
+6,6,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1999.0,B.A.,"['history', 'economics', 'political science']",3.0
+7,7,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1999.0,M.A.,['economics'],2.0
+8,8,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1999.0,M.A.,['english literature'],2.0
+9,9,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,M.A.,['english'],2.0
+10,10,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Ph.D.,['english'],3.0
+11,11,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Ph.D.,['hindi'],3.0
+12,12,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Ph.D.,['kannada'],3.0
+13,13,AAT College,Bangalore,Sampige Rd,2000.0,B.A.,['audio and music technologies'],3.0
+14,14,Acharya Pathasala College of Arts and Science,Bangalore,Narasimha Raja Colony,1956.0,B.A.,"['history', 'economics', 'music']",3.0
+15,15,Acharya Pathasala College of Arts and Science,Bangalore,Narasimha Raja Colony,1956.0,B.A.,"['history', 'economics', 'opt. kannada']",3.0
+16,16,Acharya Pathasala College of Arts and Science,Bangalore,Narasimha Raja Colony,1956.0,B.A.,"['history', 'economics', 'political science']",3.0
+17,17,Acharya Pathasala College of Arts and Science,Bangalore,Narasimha Raja Colony,1956.0,B.A.,"['journalism', 'economics', 'kannada']",3.0
+18,18,Acharya Pathasala College of Arts and Science,Bangalore,Narasimha Raja Colony,1956.0,B.A.,"['psychology', 'economics', 'sociology']",3.0
+19,19,"Al-Ameen College of Arts, Science and Commerce",Bangalore,Hosur Road,1968.0,B.A.,"['history', 'economics', 'sociology']",3.0
+20,20,"Al-Ameen College of Arts, Science and Commerce",Bangalore,Hosur Road,1968.0,M.A.,['english'],2.0
+21,21,Annamalai University - Directorate of Distance Education,Bangalore,"547/1, RV Road",1994.0,B.A.,['english'],3.0
+22,22,Azim Premji University,Bangalore,"Survey No 66, Burugunte Village, Bikkanahalli Main Road, Sarjapura",2010.0,B.A.,['economics'],3.0
+23,23,Azim Premji University,Bangalore,"Survey No 66, Burugunte Village, Bikkanahalli Main Road, Sarjapura",2010.0,B.A.,['humanities'],3.0
+24,24,Azim Premji University,Bangalore,"Survey No 66, Burugunte Village, Bikkanahalli Main Road, Sarjapura",2010.0,M.A.,['development'],2.0
+25,25,Azim Premji University,Bangalore,"Survey No 66, Burugunte Village, Bikkanahalli Main Road, Sarjapura",2010.0,M.A.,['public policy and governance'],2.0
+26,26,Bangalore University,Bangalore,"Jnanbharathi Campus, Mysore Road",1964.0,M.A.,['economics'],2.0
+27,27,Bangalore University,Bangalore,"Jnanbharathi Campus, Mysore Road",1964.0,M.A.,['english'],2.0
+28,28,Bangalore University,Bangalore,"Jnanbharathi Campus, Mysore Road",1964.0,M.A.,['french'],2.0
+29,29,Bangalore University,Bangalore,"Jnanbharathi Campus, Mysore Road",1964.0,M.A.,['german'],2.0
+30,30,Bangalore University,Bangalore,"Jnanbharathi Campus, Mysore Road",1964.0,M.A.,['hindi'],2.0
+31,31,Bangalore University,Bangalore,"Jnanbharathi Campus, Mysore Road",1964.0,M.A.,['japanese'],2.0
+32,32,Bangalore University,Bangalore,"Jnanbharathi Campus, Mysore Road",1964.0,M.A.,['kannada'],2.0
+33,33,Bangalore University,Bangalore,"Jnanbharathi Campus, Mysore Road",1964.0,M.A.,['sociology'],2.0
+34,34,Bangalore University,Bangalore,"Jnanbharathi Campus, Mysore Road",1964.0,M.A.,['spanish'],2.0
+35,35,Bangalore University,Bangalore,"Jnanbharathi Campus, Mysore Road",1964.0,M.A.,['telugu'],2.0
+36,36,Bangalore University,Bangalore,"Jnanbharathi Campus, Mysore Road",1964.0,M.A.,['urdu'],2.0
+37,37,Bangalore University - Directorate of Correspondence Courses and Distance Education,Bangalore,"Jnanabharathi Campus, Bangalore University",1994.0,B.A.,"['history', 'economics', 'political science']",3.0
+38,38,Bangalore University - Directorate of Correspondence Courses and Distance Education,Bangalore,"Jnanabharathi Campus, Bangalore University",1994.0,B.A.,"['history', 'political science', 'sociology']",3.0
+39,39,Bishop Cotton Womens Christian College,Bangalore,"3rd Cross, CSI Compound, Mission Road",1985.0,B.A.,"['history', 'economics', 'political science']",3.0
+40,40,Bishop Cotton Womens Christian College,Bangalore,"3rd Cross, CSI Compound, Mission Road",1985.0,B.A.,"['psychology', 'sociology', 'english']",3.0
+41,41,BMS College for Women,Bangalore,"Bugle rock road, Basavanagudi",1964.0,B.A.,"['history', 'economics', 'kannada']",3.0
+42,42,BMS College for Women,Bangalore,"Bugle rock road, Basavanagudi",1964.0,B.A.,"['history', 'economics', 'sociology']",3.0
+43,43,BMS College for Women,Bangalore,"Bugle rock road, Basavanagudi",1964.0,B.A.,"['psychology', 'economics', 'sociology']",3.0
+44,44,Christ (Deemed to be University),Bangalore,Hosur Road,1969.0,B.A.,"['history', 'economics', 'political science']",3.0
+45,45,Christ (Deemed to be University),Bangalore,Hosur Road,1969.0,B.A.,"['music-western classical', 'psychology', 'english']",3.0
+46,46,Christ (Deemed to be University),Bangalore,Hosur Road,1969.0,B.A.,"['performing arts', 'english', 'psychology']",3.0
+47,47,Christ (Deemed to be University),Bangalore,Hosur Road,1969.0,B.A.,['philosophy'],3.0
+48,48,Christ (Deemed to be University),Bangalore,Hosur Road,1969.0,B.A.,"['political science', 'economics', 'sociology']",3.0
+49,49,Christ (Deemed to be University),Bangalore,Hosur Road,1969.0,B.A.,"['psychology', 'economics', 'sociology']",3.0
+50,50,Christ (Deemed to be University),Bangalore,Hosur Road,1969.0,B.A.,"['psychology', 'sociology', 'english']",3.0
+51,51,Christ (Deemed to be University),Bangalore,Hosur Road,1969.0,M.A.,['applied economics'],2.0
+52,52,Christ (Deemed to be University),Bangalore,Hosur Road,1969.0,M.A.,['economics'],2.0
+53,53,Christ (Deemed to be University),Bangalore,Hosur Road,1969.0,M.A.,['sociology'],2.0
+54,54,Christ (Deemed to be University),Bangalore,Hosur Road,1969.0,M.A.,['sociology'],2.0
+55,55,CMR University,Bangalore,"Bagalur Main Road, Chagalahatti",2013.0,B.A.,"['psychology', 'english and economics']",3.0
+56,56,CMR University,Bangalore,"Bagalur Main Road, Chagalahatti",2013.0,B.A.,"['psychology', 'sociology', 'english']",3.0
+57,57,Garden City University,Bangalore,"16th KM, Old Madras Road",1992.0,M.A.,['french'],2.0
+58,58,Indian Institute of Psychology and Research - IIPR,Bangalore,"St. Anthony's Friary, #85, Hosur Road",2004.0,B.A.,"['psychology', 'marketing and economics']",3.0
+59,59,Jyoti Nivas College (Autonomous),Bangalore,"Koramangala, Hosur Road",1966.0,B.A.,"['communicative english', 'optional english', 'psychology']",3.0
+60,60,Jyoti Nivas College (Autonomous),Bangalore,"Koramangala, Hosur Road",1966.0,B.A.,"['history', 'economics', 'sociology']",3.0
+61,61,Jyoti Nivas College (Autonomous),Bangalore,"Koramangala, Hosur Road",1966.0,B.A.,"['history', 'english', 'sociology']",3.0
+62,62,Jyoti Nivas College (Autonomous),Bangalore,"Koramangala, Hosur Road",1966.0,B.A.,"['psychology', 'economics', 'sociology']",3.0
+63,63,Jyoti Nivas College (Autonomous),Bangalore,"Koramangala, Hosur Road",1966.0,B.A.,"['psychology', 'sociology', 'english']",3.0
+64,64,Jyoti Nivas College (Autonomous),Bangalore,"Koramangala, Hosur Road",1966.0,M.A.,['english'],2.0
+65,65,Karnataka College of Management and Sciences,Bangalore,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,M.A.,['english literature'],2.0
+66,66,KLES S Nijalingappa College,Bangalore,"No 1040, II Block, Rajajinagar",1963.0,B.A.,"['history', 'economics', 'political science']",3.0
+67,67,Krupanidhi Degree College,Bangalore,"12/1, Chikka Bellandur, Carmelaram Post, Varthur Hobli, off Sarjapur Road",2001.0,B.A.,"['political science', 'sociology', 'optional english']",3.0
+68,68,"M.E.S. College Of Arts,  Commerce & Science",Bangalore,"15th Cross, Professor MPL Sastry Road, Malleshwaram",1956.0,B.A.,"['history', 'economics', 'english']",3.0
+69,69,"M.E.S. College Of Arts,  Commerce & Science",Bangalore,"15th Cross, Professor MPL Sastry Road, Malleshwaram",1956.0,B.A.,"['history', 'economics', 'kannada']",3.0
+70,70,"M.E.S. College Of Arts,  Commerce & Science",Bangalore,"15th Cross, Professor MPL Sastry Road, Malleshwaram",1956.0,B.A.,"['history', 'economics', 'sociology']",3.0
+71,71,"M.E.S. College Of Arts,  Commerce & Science",Bangalore,"15th Cross, Professor MPL Sastry Road, Malleshwaram",1956.0,B.A.,"['psychology', 'economics', 'sociology']",3.0
+72,72,"M.E.S. College Of Arts,  Commerce & Science",Bangalore,"15th Cross, Professor MPL Sastry Road, Malleshwaram",1956.0,M.A.,['kannada'],2.0
+73,73,Maharani Laxmi Ammanni College,Bangalore,"Malleshwaram, 18th Cross",1972.0,B.A.,"['history', 'economics', 'political science']",3.0
+74,74,Maharani Laxmi Ammanni College,Bangalore,"Malleshwaram, 18th Cross",1972.0,B.A.,"['history', 'economics', 'sociology']",3.0
+75,75,Maharani Laxmi Ammanni College,Bangalore,"Malleshwaram, 18th Cross",1972.0,M.A.,['kannada'],2.0
+76,76,Maharani Laxmi Ammanni College,Bangalore,"Malleshwaram, 18th Cross",1972.0,Ph.D.,['kannada'],3.0
+77,77,Mount Carmel College (Autonomous),Bangalore,Palace Road,1948.0,B.A.,"['history', 'economics', 'political science']",3.0
+78,78,Mount Carmel College (Autonomous),Bangalore,Palace Road,1948.0,B.A.,"['history', 'economics', 'sociology']",3.0
+79,79,Mount Carmel College (Autonomous),Bangalore,Palace Road,1948.0,B.A.,"['political science', 'economics', 'sociology']",3.0
+80,80,Mount Carmel College (Autonomous),Bangalore,Palace Road,1948.0,B.A.,"['psychology', 'economics', 'sociology']",3.0
+81,81,Mount Carmel College (Autonomous),Bangalore,Palace Road,1948.0,B.A.,"['psychology', 'english literature', 'communication studies']",3.0
+82,82,Mount Carmel College (Autonomous),Bangalore,Palace Road,1948.0,B.A.,"['psychology', 'english literature', 'economics']",3.0
+83,83,Mount Carmel College (Autonomous),Bangalore,Palace Road,1948.0,M.A.,['economics'],2.0
+84,84,Mount Carmel College (Autonomous),Bangalore,Palace Road,1948.0,M.A.,['english'],2.0
+85,85,Mount Carmel College (Autonomous),Bangalore,Palace Road,1948.0,M.A.,['public policy'],2.0
+86,86,N.M.K.R.V. First Grade College For Women,Bangalore,"III Block, Jayanagar",1973.0,B.A.,"['history', 'economics', 'sociology']",3.0
+87,87,N.M.K.R.V. First Grade College For Women,Bangalore,"III Block, Jayanagar",1973.0,B.A.,"['psychology', 'economics', 'sociology']",3.0
+88,88,Seshadripuram College,Bangalore,"No. 27, Nagappa Street, Seshadripuram",1999.0,B.A.,"['history', 'political science', 'sociology']",3.0
+89,89,Seshadripuram College,Bangalore,"No. 27, Nagappa Street, Seshadripuram",1999.0,B.A.,"['political science', 'economics', 'sociology']",3.0
+90,90,SJR College For Women,Bangalore,"Rajajinagar, 4M  Block, 59th Cross",1994.0,B.A.,"['history', 'economics', 'political science']",3.0
+91,91,SJR College For Women,Bangalore,"Rajajinagar, 4M  Block, 59th Cross",1994.0,B.A.,"['history', 'economics', 'sociology']",3.0
+92,92,SJR College For Women,Bangalore,"Rajajinagar, 4M  Block, 59th Cross",1994.0,B.A.,"['psychology', 'economics', 'sociology']",3.0
+93,93,SJR College For Women,Bangalore,"Rajajinagar, 4M  Block, 59th Cross",1994.0,B.A.,"['psychology', 'sociology', 'opt. english']",3.0
+94,94,Smt. VHD Central Institute of Home Science,Bangalore,Sheshadri Road,1961.0,M.A.,['sociology'],2.0
+95,95,St. Francis de Sales College,Bangalore,Electronics City,2004.0,B.A.,"['history', 'economics', 'political science']",3.0
+96,96,St. Francis de Sales College,Bangalore,Electronics City,2004.0,B.A.,"['psychology', 'economics', 'sociology']",3.0
+97,97,St. Francis de Sales College,Bangalore,Electronics City,2004.0,M.A.,['english literature'],2.0
+98,98,St. Josephs College of Commerce,Bangalore,"163, Brigade Road",1949.0,B.A.,"['english literature', 'psychology', 'communicative english']",3.0
+99,99,St. Josephs University - School of Humanities,Bangalore,36 Lalbagh Road,2021.0,B.A.,"['communicative english', 'political science', 'economics']",3.0
+100,100,St. Josephs University - School of Humanities,Bangalore,36 Lalbagh Road,2021.0,B.A.,['economics and industrial relations'],3.0
+101,101,St. Josephs University - School of Humanities,Bangalore,36 Lalbagh Road,2021.0,B.A.,['economics and sociology'],3.0
+102,102,St. Josephs University - School of Humanities,Bangalore,36 Lalbagh Road,2021.0,B.A.,"['industrial relations', 'economics', 'sociology']",3.0
+103,103,St. Josephs University - School of Humanities,Bangalore,36 Lalbagh Road,2021.0,B.A.,"['political science', 'economics', 'sociology']",3.0
+104,104,St. Josephs University - School of Humanities,Bangalore,36 Lalbagh Road,2021.0,M.A.,['economics'],2.0
+105,105,St. Josephs University - School of Humanities,Bangalore,36 Lalbagh Road,2021.0,M.A.,['english'],2.0
+106,106,St. Josephs University - School of Humanities,Bangalore,36 Lalbagh Road,2021.0,M.A.,['political science'],2.0
+107,107,Surana College,Bangalore,"No. 16, South End Apartment, 16, S End Rd, Basavanagudi",1995.0,B.A.,"['history', 'economics', 'political science']",3.0
+108,108,The National College,Bangalore,"36th B Cross, 2nd Main, 7th Block, Jayanagar",1965.0,B.A.,"['history', 'economics', 'opt. kannada']",3.0
+109,109,The National College,Bangalore,"36th B Cross, 2nd Main, 7th Block, Jayanagar",1965.0,B.A.,"['history', 'economics', 'sociology']",3.0
+110,110,The National College,Bangalore,"36th B Cross, 2nd Main, 7th Block, Jayanagar",1965.0,B.A.,"['history', 'journalism', 'opt. kannada']",3.0
+111,111,The National College,Bangalore,"36th B Cross, 2nd Main, 7th Block, Jayanagar",1965.0,B.A.,"['psychology', 'economics', 'sociology']",3.0
+112,112,The National College,Bangalore,"36th B Cross, 2nd Main, 7th Block, Jayanagar",1965.0,B.A.,"['psychology', 'journalism', 'opt. kannada']",3.0
+113,113,The National College,Bangalore,"36th B Cross, 2nd Main, 7th Block, Jayanagar",1965.0,B.A.,"['psychology', 'sociology', 'opt. english']",3.0
+114,114,The National Degree College,Bangalore,"Pampa Mahakavi Road, Basavanagudi",1945.0,B.A.,"['sociology', 'economics', 'opt. english']",3.0
+115,115,The National Degree College,Bangalore,"Pampa Mahakavi Road, Basavanagudi",1945.0,B.A.,"['sociology', 'economics', 'opt. kannada']",3.0
+116,116,The National Degree College,Bangalore,"Pampa Mahakavi Road, Basavanagudi",1945.0,M.A.,['english'],2.0
+117,117,The National Degree College,Bangalore,"Pampa Mahakavi Road, Basavanagudi",1945.0,M.A.,['kannada'],2.0
+118,118,The National Degree College,Bangalore,"Pampa Mahakavi Road, Basavanagudi",1945.0,M.A.,['sociology'],2.0
+119,119,The Oxford College of Arts,Bangalore,"No.32, 19th Main, 17th 'B' Cross, Sector IV, HSR Layout",2006.0,B.A.,"['psychology', 'economics', 'sociology']",3.0
+120,120,IDeA World Design College,Bangalore,"Leeman complex, 5th Floor, Indian Express Circle , Cunningham Road",1991.0,B.V.A.,['graphic design'],4.0
+121,121,Strate School of Design,Bangalore,"Jain University #17, 5th Floor, Babburkamme Seva Samithi, Sheshadri Road",1993.0,Integrated French Master in Design program  (B.Des. +M.Des.),['identity design'],5.0
+122,122,Strate School of Design,Bangalore,"Jain University #17, 5th Floor, Babburkamme Seva Samithi, Sheshadri Road",1993.0,Integrated French Master in Design program  (B.Des. +M.Des.),['interaction design'],5.0
+123,123,Strate School of Design,Bangalore,"Jain University #17, 5th Floor, Babburkamme Seva Samithi, Sheshadri Road",1993.0,Integrated French Master in Design program  (B.Des. +M.Des.),['product design'],5.0
+124,124,Strate School of Design,Bangalore,"Jain University #17, 5th Floor, Babburkamme Seva Samithi, Sheshadri Road",1993.0,Integrated French Master in Design program (B.Des. +M.Des.),['transportation/automobile design'],5.0
+125,125,Asian Institute of Design - AID,Bangalore,"Murugeshpalya, Old Airport Road",2007.0,Diploma,['animation'],1.0
+126,126,Asian Institute of Design - AID,Bangalore,"Murugeshpalya, Old Airport Road",2007.0,Diploma,['graphic design'],1.0
+127,127,Asian Institute of Design - AID,Bangalore,"Murugeshpalya, Old Airport Road",2007.0,Diploma,['ui/ux design'],1.0
+128,128,Asian Institute of Design - AID,Bangalore,"Murugeshpalya, Old Airport Road",2007.0,Professional Diploma,['product design visualization'],2.0
+129,129,Dayananda Sagar University - School of Design and Trans Media,Bangalore,"Kudlu Gate, Hosur Road",2014.0,B.Des.,['product design'],4.0
+130,130,Dayananda Sagar University - School of Design and Trans Media,Bangalore,"Kudlu Gate, Hosur Road",2014.0,B.Des.,['user experience design'],4.0
+131,131,Institute of Industrial Design,Bangalore,"HBR Complex, 3rd floor, 15th Cross, Jayanagar 2nd Block",1988.0,Certificate Course,['automobile body design'],1.0
+132,132,Institute of Industrial Design,Bangalore,"HBR Complex, 3rd floor, 15th Cross, Jayanagar 2nd Block",1988.0,Certificate Course,['biw design course'],1.0
+133,133,Jain Deemed-to-be University - School Of Design Media and Creative Arts,Bangalore,"Sugatta Village, Hunasamaranahalli Post, Jala Hobli",1994.0,B.A.,['communication design (graphic design)'],4.0
+134,134,JD Institute Of Fashion Technology,Bangalore,"Edward House, No. 18 Brigade Rd",1988.0,Diploma,['digital graphic design'],1.0
+135,135,JD Institute Of Fashion Technology,Bangalore,"Edward House, No. 18 Brigade Rd",1988.0,Diploma,['motion graphic design'],1.0
+136,136,M S Ramaiah University of Applied Sciences,Bangalore,MSR Nagar,2013.0,B.Des.,['product design'],4.0
+137,137,M S Ramaiah University of Applied Sciences,Bangalore,MSR Nagar,2013.0,M.Des.,['product design'],2.0
+138,138,Mantra Academy,Bangalore,"503, Vistara Building, 4th Cross, Mariyappa Layout, Kammanahalli Outer Ring Road Junction",2010.0,Certificate Course,['automotive design & research'],1.0
+139,139,Mantra Academy,Bangalore,"503, Vistara Building, 4th Cross, Mariyappa Layout, Kammanahalli Outer Ring Road Junction",2010.0,Certificate Course,['automotive digital sculpting'],1.0
+140,140,Seamedu - School of Pro-Expressionism,Bangalore,"CMR University (City Campus): #2, 3rd 'C' Cross, 6th 'A' Main, 2nd Block, HRBR Layout, Kalyana Nagar",1994.0,B.Sc.,['animation and film making'],3.0
+141,141,"Srishti Manipal Institute of Art, Design and Technology",Bangalore,"MAHE Bengaluru Campus, Govindapura, Yelahanka",1996.0,B.Des.,['business services and system design'],4.0
+142,142,"Srishti Manipal Institute of Art, Design and Technology",Bangalore,"MAHE Bengaluru Campus, Govindapura, Yelahanka",1996.0,B.Des.,['creative and applied computation'],4.0
+143,143,"Srishti Manipal Institute of Art, Design and Technology",Bangalore,"MAHE Bengaluru Campus, Govindapura, Yelahanka",1996.0,B.Des.,['industrial arts and design practices'],4.0
+144,144,"Srishti Manipal Institute of Art, Design and Technology",Bangalore,"MAHE Bengaluru Campus, Govindapura, Yelahanka",1996.0,B.Des.,['public space design'],4.0
+145,145,Indian Institute of Fashion Technology (IIFT),Ahmedabad,"#3, 1/6, 1st Cross Road, MC Road, Vijayanagar",2001.0,B.Sc.,['fashion and apparel design'],3.0
+146,146,Indian Institute of Fashion Technology (IIFT),Ahmedabad,"#3, 1/6, 1st Cross Road, MC Road, Vijayanagar",2001.0,Diploma,['fashion designing & boutique management'],1.0
+147,147,Indian Institute of Fashion Technology (IIFT),Ahmedabad,"#3, 1/6, 1st Cross Road, MC Road, Vijayanagar",2001.0,Diploma,['fashion designing & boutique management'],1.0
+148,148,Indian Institute of Fashion Technology (IIFT),Ahmedabad,"#3, 1/6, 1st Cross Road, MC Road, Vijayanagar",2001.0,M.F.M.,['master of fashion management'],2.0
+149,149,Indian Institute of Fashion Technology (IIFT),Ahmedabad,"#3, 1/6, 1st Cross Road, MC Road, Vijayanagar",2001.0,Post Graduate Diploma,['fashion designing & boutique management'],1.0
+150,150,Indian Institute of Fashion Technology (IIFT),Ahmedabad,"#3, 1/6, 1st Cross Road, MC Road, Vijayanagar",2001.0,Post Graduate Diploma,['fashion designing & boutique management'],1.0
+151,151,IDeA World Design College,Ahmedabad,"Leeman complex, 5th Floor, Indian Express Circle , Cunningham Road",1991.0,B.Sc.,['fashion and apparel design'],3.0
+152,152,IDeA World Design College,Ahmedabad,"Leeman complex, 5th Floor, Indian Express Circle , Cunningham Road",1991.0,Graduate Program,['fashion design'],1.0
+153,153,IDeA World Design College,Ahmedabad,"Leeman complex, 5th Floor, Indian Express Circle , Cunningham Road",1991.0,Post Graduate Program,['fashion design'],1.0
+154,154,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Ahmedabad,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1991.0,Advanced Diploma,['fashion design'],2.0
+155,155,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Ahmedabad,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1991.0,B.Sc.,['fashion designing'],3.0
+156,156,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Ahmedabad,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1991.0,Diploma,['fashion design'],1.0
+157,157,Baldwin Womens Methodist College,Ahmedabad,"90, Richmond Road",1995.0,B.Sc.,['fashion and apparel design'],3.0
+158,158,IDI Creative Design Academy,Ahmedabad,"OMBR Layout, Chikka Banaswadi",2009.0,Advanced Diploma,['fashion design'],2.0
+160,160,IDI Creative Design Academy,Ahmedabad,"OMBR Layout, Chikka Banaswadi",2009.0,Graduate Diploma,['fashion design'],1.0
+161,161,NIFD Global HSR Layout,Ahmedabad,"#2318, 3rd Floor, 27th Main Rd, 1st Sector, HSR Layout",1994.0,Advanced Program,['fashion design'],2.0
+162,162,NIFD Global HSR Layout,Ahmedabad,"#2318, 3rd Floor, 27th Main Rd, 1st Sector, HSR Layout",1994.0,B.Sc.,['fashion designing'],3.0
+163,163,NIFD Global HSR Layout,Ahmedabad,"#2318, 3rd Floor, 27th Main Rd, 1st Sector, HSR Layout",1994.0,Foundation Program,['fashion design'],1.0
+164,164,NIFD Global HSR Layout,Ahmedabad,"#2318, 3rd Floor, 27th Main Rd, 1st Sector, HSR Layout",1994.0,M.Sc.,['fashion design and management'],2.0
+165,165,NIFD Global HSR Layout,Ahmedabad,"#2318, 3rd Floor, 27th Main Rd, 1st Sector, HSR Layout",1994.0,Specialisation Program,['fashion design'],3.0
+166,166,NIFD Global HSR Layout,Ahmedabad,"#2318, 3rd Floor, 27th Main Rd, 1st Sector, HSR Layout",1994.0,Super Specialisation Program,['fashion design'],2.0
+167,167,NITTE School of Fashion Technology and Interior Design,Ahmedabad,"NITTE Campus, BSF Campus, Yelahanka",1994.0,B.Sc.,['fashion and apparel design'],3.0
+168,168,NITTE School of Fashion Technology and Interior Design,Ahmedabad,"NITTE Campus, BSF Campus, Yelahanka",1994.0,Diploma,['fashion design'],1.0
+169,169,VET BVL Polytechnic,Ahmedabad,"14th Main, 2nd Phase, JP Nagar",1985.0,Diploma,['apparel design & fabrication technology'],3.0
+170,170,Acharya Institute of Graduate Studies,Ahmedabad,Acharya Dr. Sarvepalli Radhakrishnan Road,2005.0,B.Sc.,['fashion and apparel design'],3.0
+171,171,Acharya Polytechnic,Ahmedabad,Soladevanahalli,1990.0,Diploma,['apparel design & fabrication technology'],3.0
+172,172,Acharya School of Design,Ahmedabad,"Soladevanahalli,",1994.0,B.Sc.,['fashion and apparel design'],3.0
+173,173,Alliance School of Design,Ahmedabad,"University Campus, Anekal",2010.0,B.Des.,['fashion design'],4.0
+174,174,ALT Training College,Ahmedabad,"Kaikondanahalli, Carmelram Post, Sarjapur Road",1991.0,Diploma,['fashion design & apparel merchandising'],1.0
+175,175,Amity University Bengaluru,Ahmedabad,"NH-648, Devanahalli - Doddaballapur Road, Devanahalli",1994.0,B.Des.,['fashion design'],4.0
+176,176,Army Institute of Fashion and Design,Ahmedabad,"Nagareshwara Nagenahalli, Kothanur PO",2004.0,B.Sc.,['fashion and apparel design'],3.0
+177,177,Bangalore University,Ahmedabad,"Jnanbharathi Campus, Mysore Road",1964.0,B.Sc.,['fashion and apparel design'],3.0
+178,178,Bangalore University,Ahmedabad,"Jnanbharathi Campus, Mysore Road",1964.0,M.Sc.,['fashion and apparel design'],2.0
+179,179,Charans International Institute of Fashion Technology,Ahmedabad,"Sadashiva Mudaliar Rd, Halasuru, Dodakattappa",1994.0,Diploma,['fashion design'],1.0
+180,180,Cindrebay School Of Fashion And Interior Design,Ahmedabad,"#825, Puttadas Complex, 7th Block, Jayanagar",2006.0,Diploma,['fashion design & apparel merchandising'],1.0
+181,181,Eduleem School of Design - Interior and Fashion,Ahmedabad,"1st Floor, Left Wing, Sharanya Sagar Building, Outer Ring Rd, HSR Layout",1994.0,B.Voc.,['fashion design'],3.0
+182,182,Eduleem School of Design - Interior and Fashion,Ahmedabad,"1st Floor, Left Wing, Sharanya Sagar Building, Outer Ring Rd, HSR Layout",1994.0,Diploma,['fashion design'],1.0
+183,183,Ghousia Polytechnic For Women,Ahmedabad,Hosur Road,1962.0,Diploma,['apparel design & fabrication technology'],3.0
+184,184,"ICAT Design and Media College, Bangalore",Ahmedabad,"424, Bommanahalli, Hosur Main Road, Bangalore - 560 068",1994.0,B.Sc.,['fashion and apparel design'],3.0
+185,185,International Institute of Fashion Design,Ahmedabad,"Prestige Emporium, 2nd Floor, M. G. Road",2007.0,Advanced Diploma,['fashion design'],2.0
+186,186,International Institute of Fashion Design,Ahmedabad,"Prestige Emporium, 2nd Floor, M. G. Road",2007.0,B.Sc.,['fashion designing'],3.0
+187,187,International Institute of Fashion Design,Ahmedabad,"Prestige Emporium, 2nd Floor, M. G. Road",2007.0,Diploma,['fashion design'],1.0
+188,188,International Institute of Fashion Design,Ahmedabad,"Prestige Emporium, 2nd Floor, M. G. Road",2007.0,M.Sc.,['fashion design and management'],2.0
+189,189,Jain Deemed-to-be University - School Of Design Media and Creative Arts,Ahmedabad,"Sugatta Village, Hunasamaranahalli Post, Jala Hobli",1994.0,B.A.,['fashion design'],4.0
+190,190,JD Institute Of Fashion Technology,Ahmedabad,"Edward House, No. 18 Brigade Rd",1988.0,B.Des.,['fashion design'],4.0
+191,191,JD Institute Of Fashion Technology,Ahmedabad,"Edward House, No. 18 Brigade Rd",1988.0,B.Sc.,['fashion and apparel design'],3.0
+192,192,JD Institute Of Fashion Technology,Ahmedabad,"Edward House, No. 18 Brigade Rd",1988.0,Diploma,['fashion design'],1.0
+193,193,JD Institute Of Fashion Technology,Ahmedabad,"Edward House, No. 18 Brigade Rd",1988.0,M.A.,['fashion communication'],2.0
+194,194,JD Institute Of Fashion Technology,Ahmedabad,"Edward House, No. 18 Brigade Rd",1988.0,M.B.A.,['fashion business and event management'],2.0
+195,195,JD Institute Of Fashion Technology,Ahmedabad,"Edward House, No. 18 Brigade Rd",1988.0,M.Sc.,['fashion and textile design'],2.0
+196,196,JD Institute Of Fashion Technology,Ahmedabad,"Edward House, No. 18 Brigade Rd",1988.0,M.Sc.,['fashion design and management'],2.0
+197,197,KLES S Nijalingappa College,Ahmedabad,"No 1040, II Block, Rajajinagar",1963.0,B.Sc.,['fashion and apparel design'],3.0
+199,199,LISAA School of Design,Ahmedabad,"# 30, LISAA School Of Design, Hosur Road, Chikku Lakshmaiah Layout, Adugodi",2012.0,B.Sc.,['fashion and apparel design'],3.0
+200,200,LISAA School of Design,Ahmedabad,"# 30, LISAA School Of Design, Hosur Road, Chikku Lakshmaiah Layout, Adugodi",2012.0,International Diploma,['fashion and textile design'],3.0
+201,201,LISAA School of Design,Ahmedabad,"# 30, LISAA School Of Design, Hosur Road, Chikku Lakshmaiah Layout, Adugodi",2012.0,M.Sc.,['fashion and apparel design'],2.0
+202,202,LISAA School of Design,Ahmedabad,"# 30, LISAA School Of Design, Hosur Road, Chikku Lakshmaiah Layout, Adugodi",2012.0,Post Graduate Diploma,['fashion design and business management'],2.0
+203,203,M S Ramaiah University of Applied Sciences,Ahmedabad,MSR Nagar,2013.0,B.Des.,['fashion design'],4.0
+204,204,Mount Carmel College (Autonomous),Ahmedabad,Palace Road,1948.0,B.Sc.,['fashion and apparel design'],3.0
+205,205,National Institute of Fashion Technology (NIFT),Ahmedabad,"NIFT Campus, C.A. Site #21, Sector-1, 27th Main, HSR Layout",1986.0,B.Des.,['accessory design'],4.0
+206,206,National Institute of Fashion Technology (NIFT),Ahmedabad,"NIFT Campus, C.A. Site #21, Sector-1, 27th Main, HSR Layout",1986.0,B.Des.,['fashion communication'],4.0
+207,207,National Institute of Fashion Technology (NIFT),Ahmedabad,"NIFT Campus, C.A. Site #21, Sector-1, 27th Main, HSR Layout",1986.0,B.Des.,['fashion design'],4.0
+208,208,National Institute of Fashion Technology (NIFT),Ahmedabad,"NIFT Campus, C.A. Site #21, Sector-1, 27th Main, HSR Layout",1986.0,B.Des.,['fashion design'],4.0
+209,209,National Institute of Fashion Technology (NIFT),Ahmedabad,"NIFT Campus, C.A. Site #21, Sector-1, 27th Main, HSR Layout",1986.0,M.Des.,['fashion design'],2.0
+210,210,National Institute of Fashion Technology (NIFT),Ahmedabad,"NIFT Campus, C.A. Site #21, Sector-1, 27th Main, HSR Layout",1986.0,M.F.M.,['master of fashion management'],2.0
+211,211,National Institute of Fashion Technology (NIFT),Ahmedabad,"NIFT Campus, C.A. Site #21, Sector-1, 27th Main, HSR Layout",1986.0,M.F.T.,['master of fashion technology'],2.0
+212,212,NIF Global,Ahmedabad,"2nd Floor, Davanum Emporium, 46/18, MG Rd",2004.0,B.Des.,['fashion design'],4.0
+213,213,NIF Global,Ahmedabad,"2nd Floor, Davanum Emporium, 46/18, MG Rd",2004.0,B.Voc.,['fashion design'],3.0
+214,214,Pearl Academy,Ahmedabad,"31, Residency Rd",2019.0,M.Des.,['fashion design'],2.0
+215,215,Presidency School of Design,Ahmedabad,"Itgalpura, Rajanukunte, Yelahanka",2013.0,B.Des.,['fashion design'],4.0
+216,216,Rajiv Gandhi Memorial Polytechnic College,Ahmedabad,Mallathahalli,1992.0,Diploma,['apparel design & fabrication technology'],3.0
+217,217,Ramaiah Polytechnic,Ahmedabad,"MS Ramaiah Nagar, MSRIT Post",1997.0,Diploma,['apparel design & fabrication technology'],3.0
+218,218,Raman Polytechnic,Ahmedabad,"Vishwabharathi Campus 134, Kamakshipalya, Magadi Main Road",1984.0,Diploma,['apparel design & fabrication technology'],3.0
+219,219,School of Design - CMR University,Ahmedabad,"Hennur Bagalur Main Road, Chagalatti",2021.0,B.Des.,['fashion design'],4.0
+220,220,School of Professional Studies - Garden City University,Ahmedabad,"16th KM, Old Madras Road",1994.0,B.Sc.,['fashion and apparel design'],3.0
+221,221,School of Professional Studies - Garden City University,Ahmedabad,"16th KM, Old Madras Road",1994.0,M.Sc.,['fashion and apparel design'],2.0
+222,222,Seshadripuram College,Ahmedabad,"No. 27, Nagappa Street, Seshadripuram",1999.0,B.Sc.,['fashion and apparel design'],3.0
+223,223,Sri Sri Institute of Fashion Studies,Ahmedabad,"SSRVM Educational Campus, 21Km, Kanakapura Road, Udayapura",1994.0,B.Sc.,['fashion and apparel design'],3.0
+224,224,T. John College,Ahmedabad,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,B.Sc.,['fashion and apparel design'],3.0
+225,225,The Oxford College of Science,Ahmedabad,"No.32, 17th B Main, Sector IV, HSR Layout",1994.0,B.Sc.,['fashion and apparel design'],3.0
+226,226,The Oxford College of Science,Ahmedabad,"No.32, 17th B Main, Sector IV, HSR Layout",1994.0,M.Sc.,['apparel technology & management'],2.0
+227,227,Vidya Fashion Academy,Ahmedabad,"1st floor, Suraj Towers, 27th cross, Jayanagar 3rd block",1994.0,Diploma,['fashion design'],1.0
+228,228,Vogue Institute of Art and Design,Ahmedabad,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,Diploma,[],1.0
+229,229,Vogue Institute of Art and Design,Ahmedabad,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,B.Sc.,['fashion and apparel design'],3.0
+230,230,Vogue Institute of Art and Design,Ahmedabad,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,Diploma,['fashion design'],1.0
+231,231,Vogue Institute of Art and Design,Ahmedabad,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,Graduate Diploma,['fashion designing & management'],1.0
+232,232,Xaviers Institute of Business Management Studies,Ahmedabad,"1st Floor, JBA Complex, 60 Feet Nehru Road",1994.0,Advanced Diploma,['fashion design'],2.0
+233,233,IDeA World Design College,Bangalore,"Leeman complex, 5th Floor, Indian Express Circle , Cunningham Road",1991.0,B.Sc.,['interior design & decoration'],3.0
+234,234,IDeA World Design College,Bangalore,"Leeman complex, 5th Floor, Indian Express Circle , Cunningham Road",1991.0,Graduate Program,['interior design'],1.0
+235,235,IDeA World Design College,Bangalore,"Leeman complex, 5th Floor, Indian Express Circle , Cunningham Road",1991.0,Post Graduate Program,['interior design'],1.0
+236,236,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1991.0,B.Sc.,['interior design'],3.0
+237,237,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1991.0,Diploma,['interior design'],1.0
+238,238,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1991.0,Master Diploma,['interior design'],2.0
+239,239,NIFD Global HSR Layout,Bangalore,"#2318, 3rd Floor, 27th Main Rd, 1st Sector, HSR Layout",1994.0,Advanced Program,['interior design'],2.0
+240,240,NIFD Global HSR Layout,Bangalore,"#2318, 3rd Floor, 27th Main Rd, 1st Sector, HSR Layout",1994.0,B.Sc.,['interior design'],3.0
+241,241,NIFD Global HSR Layout,Bangalore,"#2318, 3rd Floor, 27th Main Rd, 1st Sector, HSR Layout",1994.0,Foundation Program,['interior design'],1.0
+242,242,NIFD Global HSR Layout,Bangalore,"#2318, 3rd Floor, 27th Main Rd, 1st Sector, HSR Layout",1994.0,M.Sc.,['interior design'],2.0
+243,243,NIFD Global HSR Layout,Bangalore,"#2318, 3rd Floor, 27th Main Rd, 1st Sector, HSR Layout",1994.0,Specialisation Program,['interior design'],3.0
+244,244,NIFD Global HSR Layout,Bangalore,"#2318, 3rd Floor, 27th Main Rd, 1st Sector, HSR Layout",1994.0,Super Specialisation Program,['interior design'],2.0
+245,245,NITTE School of Fashion Technology and Interior Design,Bangalore,"NITTE Campus, BSF Campus, Yelahanka",1994.0,B.Sc.,['interior design & decoration'],3.0
+246,246,NITTE School of Fashion Technology and Interior Design,Bangalore,"NITTE Campus, BSF Campus, Yelahanka",1994.0,Diploma,['interior design'],1.0
+247,247,Animaster College of Animation and Design,Bangalore,"299, 2nd Main, 6th Cross Road, 1st Block, RT Nagar",2003.0,B.V.A.,['bachelor of visual arts in interior & spatial design'],4.0
+248,248,Army Institute of Fashion and Design,Bangalore,"Nagareshwara Nagenahalli, Kothanur PO",2004.0,B.Sc.,['interior design & decoration'],3.0
+249,249,Asian Institute of Design - AID,Bangalore,"Murugeshpalya, Old Airport Road",2007.0,Professional Diploma,['spatial design'],2.0
+250,250,Bangalore School of Design,Bangalore,"Devanna Compound, K.Narayanapura, Kothanur Post",2016.0,B.Sc.,['interior design'],3.0
+251,251,Cindrebay School Of Fashion And Interior Design,Bangalore,"#825, Puttadas Complex, 7th Block, Jayanagar",2006.0,B.Sc.,['interior design'],3.0
+252,252,Cindrebay School Of Fashion And Interior Design,Bangalore,"#825, Puttadas Complex, 7th Block, Jayanagar",2006.0,Diploma,['interior design & space management'],1.0
+253,253,"Dreamzone School of Creative Studies, Basaveshwara Nagar",Bangalore,"3rd Stage, 3rd Block, Basaveshwara Nagar",2005.0,Diploma,['interior architecture & design'],1.0
+254,254,"Dreamzone School of Creative Studies, Basaveshwara Nagar",Bangalore,"3rd Stage, 3rd Block, Basaveshwara Nagar",2005.0,Master Diploma,['interior architecture & design'],1.0
+255,255,Eduleem School of Design - Interior and Fashion,Bangalore,"1st Floor, Left Wing, Sharanya Sagar Building, Outer Ring Rd, HSR Layout",1994.0,B.Voc.,['interior design'],3.0
+256,256,iPixio Design College,Bangalore,"#36, 6th Block,100 Feet Inner Ring Road, Koramangala",1994.0,B.V.A.,['bachelor of visual arts in interior & spatial design'],4.0
+257,257,iPixio Design College,Bangalore,"#36, 6th Block,100 Feet Inner Ring Road, Koramangala",1994.0,B.V.A.,['bachelor of visual arts in product design'],4.0
+258,258,JD Institute Of Fashion Technology,Bangalore,"Edward House, No. 18 Brigade Rd",1988.0,B.Des.,['interior design'],4.0
+259,259,JD Institute Of Fashion Technology,Bangalore,"Edward House, No. 18 Brigade Rd",1988.0,B.Sc.,['interior design & decoration'],3.0
+260,260,JD Institute Of Fashion Technology,Bangalore,"Edward House, No. 18 Brigade Rd",1988.0,Diploma,['interior design'],1.0
+261,261,LISAA School of Design,Bangalore,"# 30, LISAA School Of Design, Hosur Road, Chikku Lakshmaiah Layout, Adugodi",2012.0,International Diploma,"['interior', 'product and environmental design']",4.0
+262,262,LISAA School of Design,Bangalore,"# 30, LISAA School Of Design, Hosur Road, Chikku Lakshmaiah Layout, Adugodi",2012.0,M.Sc.,['interior design'],2.0
+263,263,LISAA School of Design,Bangalore,"# 30, LISAA School Of Design, Hosur Road, Chikku Lakshmaiah Layout, Adugodi",2012.0,Post Graduate Diploma,['interior design and business management'],2.0
+264,264,Mount Carmel College (Autonomous),Bangalore,Palace Road,1948.0,B.Sc.,['interior design & management'],3.0
+265,265,NIF Global,Bangalore,"2nd Floor, Davanum Emporium, 46/18, MG Rd",2004.0,B.Des.,['interior design'],4.0
+266,266,Pearl Academy,Bangalore,"31, Residency Rd",2019.0,B.Des.,['interior architectural design'],4.0
+267,267,"School of Design, Media, and Creative Arts - Jain (Deemed-to-be) University",Bangalore,Jayanagar 9th Block,2000.0,B.Sc.,['interior design'],3.0
+268,268,Vogue Institute of Art and Design,Bangalore,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,B.Sc.,[],3.0
+269,269,Vogue Institute of Art and Design,Bangalore,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,B.Sc.,['interior design'],3.0
+270,270,Vogue Institute of Art and Design,Bangalore,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,Diploma,['interior design'],1.0
+271,271,Vogue Institute of Art and Design,Bangalore,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,Graduate Diploma,['interior design'],1.0
+272,272,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1991.0,B.V.A.,['animation & multimedia'],4.0
+273,273,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1991.0,B.V.A.,['bachelor of visual arts in applied arts and graphic design'],4.0
+274,274,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Certificate Course,['bharatanatyam'],1.0
+275,275,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Certificate Course,['kuchipudi'],1.0
+276,276,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Certificate Course,['mohiniyattam'],1.0
+277,277,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Diploma,['bharatanatyam'],1.0
+278,278,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Diploma,['kuchipudi'],1.0
+279,279,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Diploma,['mohiniyattam'],1.0
+280,280,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,M.F.A.,['bharathanatyam'],2.0
+281,281,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,M.F.A.,['kuchipudi'],2.0
+282,282,Animaster College of Animation and Design,Bangalore,"299, 2nd Main, 6th Cross Road, 1st Block, RT Nagar",2003.0,B.V.A.,['bachelor of visual arts in applied arts and graphic design'],4.0
+283,283,Animaster College of Animation and Design,Bangalore,"299, 2nd Main, 6th Cross Road, 1st Block, RT Nagar",2003.0,B.V.A.,['product design'],4.0
+284,284,Asian Institute of Design - AID,Bangalore,"Murugeshpalya, Old Airport Road",2007.0,B.F.A.,['digital art and animation'],4.0
+285,285,iPixio Design College,Bangalore,"#36, 6th Block,100 Feet Inner Ring Road, Koramangala",1994.0,B.V.A.,['bachelor of visual arts in applied arts and graphic design'],4.0
+286,286,Karnataka Chitrakala Parishad College of Fine Arts,Bangalore,"Art Complex, Kumara Krupa Road",1994.0,B.V.A.,['bachelor of visual arts in applied arts and graphic design'],4.0
+287,287,Karnataka Chitrakala Parishad College of Fine Arts,Bangalore,"Art Complex, Kumara Krupa Road",1994.0,B.V.A.,['bachelor of visual arts in art history'],4.0
+288,288,Karnataka Chitrakala Parishad College of Fine Arts,Bangalore,"Art Complex, Kumara Krupa Road",1994.0,B.V.A.,['bachelor of visual arts in painting'],4.0
+289,289,Karnataka Chitrakala Parishad College of Fine Arts,Bangalore,"Art Complex, Kumara Krupa Road",1994.0,B.V.A.,['bachelor of visual arts in sculpture'],4.0
+290,290,Karnataka Chitrakala Parishad College of Fine Arts,Bangalore,"Art Complex, Kumara Krupa Road",1994.0,B.V.A.,['print making'],4.0
+291,291,Karnataka Chitrakala Parishad College of Fine Arts,Bangalore,"Art Complex, Kumara Krupa Road",1994.0,M.V.A,['master of visual arts in applied art'],2.0
+292,292,Karnataka Chitrakala Parishad College of Fine Arts,Bangalore,"Art Complex, Kumara Krupa Road",1994.0,M.V.A.,['master of visual arts in art history'],2.0
+293,293,Karnataka Chitrakala Parishad College of Fine Arts,Bangalore,"Art Complex, Kumara Krupa Road",1994.0,M.V.A.,['master of visual arts in graphic art'],2.0
+294,294,Karnataka Chitrakala Parishad College of Fine Arts,Bangalore,"Art Complex, Kumara Krupa Road",1994.0,M.V.A.,['master of visual arts in painting'],2.0
+295,295,Karnataka Chitrakala Parishad College of Fine Arts,Bangalore,"Art Complex, Kumara Krupa Road",1994.0,M.V.A.,['master of visual arts in sculpture'],2.0
+296,296,Vogue Institute of Art and Design,Bangalore,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,B.V.A.,['animation & multimedia'],4.0
+297,297,Vogue Institute of Art and Design,Bangalore,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,B.V.A.,['textile design'],4.0
+298,298,Solitaire Diamond Institute,Bangalore,"11th Main, Jayanagar 4th Block",2009.0,Certificate Course,['diamond grading & identification'],1.0
+299,299,Solitaire Diamond Institute,Bangalore,"11th Main, Jayanagar 4th Block",2009.0,Diploma,['gems and jewellery'],1.0
+300,300,Solitaire Diamond Institute,Bangalore,"11th Main, Jayanagar 4th Block",2009.0,Diploma,['jewellery designing with cad'],1.0
+301,301,IDeA World Design College,Bangalore,"Leeman complex, 5th Floor, Indian Express Circle , Cunningham Road",1991.0,Diploma,['jewellery designing'],1.0
+302,302,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1991.0,Advanced Diploma,['jewellery design'],2.0
+303,303,JD Institute Of Fashion Technology,Bangalore,"Edward House, No. 18 Brigade Rd",1988.0,Diploma,['jewellery designing'],1.0
+304,304,National Institute of Fashion Technology (NIFT),Bangalore,"NIFT Campus, C.A. Site #21, Sector-1, 27th Main, HSR Layout",1986.0,B.Des.,['accessory design'],4.0
+305,305,Vogue Institute of Art and Design,Bangalore,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,B.Des.,[],4.0
+306,306,Vogue Institute of Art and Design,Bangalore,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,B.Sc.,['jewellery design and management'],3.0
+307,307,Vogue Institute of Art and Design,Bangalore,"Anand Towers, III Floor, Rajaram Mohan Roy Road,  Richmond Circle",1996.0,Graduate Diploma,['jewellery designing manufacturing'],1.0
+308,308,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['journalism', 'english', 'political science']",3.0
+309,309,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['psychology', 'journalism', 'english']",3.0
+310,310,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1994.0,Diploma,['acting'],2.0
+311,311,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1994.0,Diploma,['visual communication'],1.0
+313,313,AIMS Institutes,Bangalore,"1st cross, 1st stage, Peenya",1994.0,B.A.,"['journalism', 'psychology', 'optional english']",3.0
+314,314,Baldwin Womens Methodist College,Bangalore,"90, Richmond Road",1994.0,B.A.,"['journalism', 'political science', 'optional. english']",3.0
+315,315,Baldwin Womens Methodist College,Bangalore,"90, Richmond Road",1994.0,B.A.,[],3.0
+316,316,Center for Management Studies (Jain University) - CMS,Bangalore,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,B.A.,['journalism & mass communication'],3.0
+317,317,Center for Management Studies (Jain University) - CMS,Bangalore,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,M.A.,['journalism & mass communication'],2.0
+318,318,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['journalism', 'political science', 'english literature']",3.0
+319,319,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['journalism', 'psychology', 'computer science']",3.0
+320,320,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['psychology', 'english literature', 'journalism']",3.0
+321,321,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,M.A.,['journalism & mass communication'],2.0
+322,322,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,M.A.,[],2.0
+323,323,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",1994.0,B.A.,"['psychology', 'journalism', 'english']",3.0
+324,324,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",1994.0,M.A.,['journalism and communication'],2.0
+325,325,AAT College,Bangalore,Sampige Rd,1994.0,B.Sc.,['visual communication'],3.0
+326,326,AAT College,Bangalore,Sampige Rd,1994.0,M.B.A.,['media studies'],2.0
+327,327,Aimfill International,Bangalore,"Lakshmi Complex, 27th Cross Rd, 4th T Block East, 4th Block, Jayanagar",1994.0,Diploma,['acting'],1.0
+328,328,Aimfill International,Bangalore,"Lakshmi Complex, 27th Cross Rd, 4th T Block East, 4th Block, Jayanagar",1994.0,PG Diploma,['acting'],2.0
+329,329,"Al-Ameen College of Arts, Science and Commerce",Bangalore,Hosur Road,1994.0,B.A.,"['journalism', 'political science', 'optional. english']",3.0
+330,330,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['journalism', 'english', 'political science']",3.0
+331,331,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['psychology', 'journalism', 'english']",3.0
+332,332,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1994.0,Diploma,['acting'],2.0
+333,333,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1994.0,Diploma,['visual communication'],1.0
+335,335,AIMS Institutes,Bangalore,"1st cross, 1st stage, Peenya",1994.0,B.A.,"['journalism', 'psychology', 'optional english']",3.0
+336,336,Baldwin Womens Methodist College,Bangalore,"90, Richmond Road",1994.0,B.A.,"['journalism', 'political science', 'optional. english']",3.0
+337,337,Baldwin Womens Methodist College,Bangalore,"90, Richmond Road",1994.0,B.A.,[],3.0
+338,338,Center for Management Studies (Jain University) - CMS,Bangalore,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,B.A.,['journalism & mass communication'],3.0
+339,339,Center for Management Studies (Jain University) - CMS,Bangalore,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,M.A.,['journalism & mass communication'],2.0
+340,340,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['journalism', 'political science', 'english literature']",3.0
+341,341,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['journalism', 'psychology', 'computer science']",3.0
+342,342,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['psychology', 'english literature', 'journalism']",3.0
+343,343,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,M.A.,['journalism & mass communication'],2.0
+344,344,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,M.A.,[],2.0
+345,345,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",1994.0,B.A.,"['psychology', 'journalism', 'english']",3.0
+346,346,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",1994.0,M.A.,['journalism and communication'],2.0
+347,347,AAT College,Bangalore,Sampige Rd,1994.0,B.Sc.,['visual communication'],3.0
+348,348,AAT College,Bangalore,Sampige Rd,1994.0,M.B.A.,['media studies'],2.0
+349,349,Aimfill International,Bangalore,"Lakshmi Complex, 27th Cross Rd, 4th T Block East, 4th Block, Jayanagar",1994.0,Diploma,['acting'],1.0
+350,350,Aimfill International,Bangalore,"Lakshmi Complex, 27th Cross Rd, 4th T Block East, 4th Block, Jayanagar",1994.0,PG Diploma,['acting'],2.0
+351,351,"Al-Ameen College of Arts, Science and Commerce",Bangalore,Hosur Road,1994.0,B.A.,"['journalism', 'political science', 'optional. english']",3.0
+352,352,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['journalism', 'english', 'political science']",3.0
+353,353,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['psychology', 'journalism', 'english']",3.0
+354,354,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1994.0,Diploma,['acting'],2.0
+355,355,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1994.0,Diploma,['visual communication'],1.0
+357,357,AIMS Institutes,Bangalore,"1st cross, 1st stage, Peenya",1994.0,B.A.,"['journalism', 'psychology', 'optional english']",3.0
+358,358,Baldwin Womens Methodist College,Bangalore,"90, Richmond Road",1994.0,B.A.,"['journalism', 'political science', 'optional. english']",3.0
+359,359,Baldwin Womens Methodist College,Bangalore,"90, Richmond Road",1994.0,B.A.,[],3.0
+360,360,Center for Management Studies (Jain University) - CMS,Bangalore,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,B.A.,['journalism & mass communication'],3.0
+361,361,Center for Management Studies (Jain University) - CMS,Bangalore,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,M.A.,['journalism & mass communication'],2.0
+362,362,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['journalism', 'political science', 'english literature']",3.0
+363,363,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['journalism', 'psychology', 'computer science']",3.0
+364,364,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['psychology', 'english literature', 'journalism']",3.0
+365,365,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,M.A.,['journalism & mass communication'],2.0
+366,366,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,M.A.,[],2.0
+367,367,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",1994.0,B.A.,"['psychology', 'journalism', 'english']",3.0
+368,368,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",1994.0,M.A.,['journalism and communication'],2.0
+369,369,AAT College,Bangalore,Sampige Rd,1994.0,B.Sc.,['visual communication'],3.0
+370,370,AAT College,Bangalore,Sampige Rd,1994.0,M.B.A.,['media studies'],2.0
+371,371,Aimfill International,Bangalore,"Lakshmi Complex, 27th Cross Rd, 4th T Block East, 4th Block, Jayanagar",1994.0,Diploma,['acting'],1.0
+372,372,Aimfill International,Bangalore,"Lakshmi Complex, 27th Cross Rd, 4th T Block East, 4th Block, Jayanagar",1994.0,PG Diploma,['acting'],2.0
+373,373,"Al-Ameen College of Arts, Science and Commerce",Bangalore,Hosur Road,1994.0,B.A.,"['journalism', 'political science', 'optional. english']",3.0
+374,374,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['journalism', 'english', 'political science']",3.0
+375,375,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['psychology', 'journalism', 'english']",3.0
+376,376,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1994.0,Diploma,['acting'],2.0
+377,377,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1994.0,Diploma,['visual communication'],1.0
+379,379,AIMS Institutes,Bangalore,"1st cross, 1st stage, Peenya",1994.0,B.A.,"['journalism', 'psychology', 'optional english']",3.0
+380,380,Baldwin Womens Methodist College,Bangalore,"90, Richmond Road",1994.0,B.A.,"['journalism', 'political science', 'optional. english']",3.0
+381,381,Baldwin Womens Methodist College,Bangalore,"90, Richmond Road",1994.0,B.A.,[],3.0
+382,382,Center for Management Studies (Jain University) - CMS,Bangalore,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,B.A.,['journalism & mass communication'],3.0
+383,383,Center for Management Studies (Jain University) - CMS,Bangalore,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,M.A.,['journalism & mass communication'],2.0
+384,384,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['journalism', 'political science', 'english literature']",3.0
+385,385,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['journalism', 'psychology', 'computer science']",3.0
+386,386,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['psychology', 'english literature', 'journalism']",3.0
+387,387,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,M.A.,['journalism & mass communication'],2.0
+388,388,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,M.A.,[],2.0
+389,389,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",1994.0,B.A.,"['psychology', 'journalism', 'english']",3.0
+390,390,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",1994.0,M.A.,['journalism and communication'],2.0
+391,391,AAT College,Bangalore,Sampige Rd,1994.0,B.Sc.,['visual communication'],3.0
+392,392,AAT College,Bangalore,Sampige Rd,1994.0,M.B.A.,['media studies'],2.0
+393,393,Aimfill International,Bangalore,"Lakshmi Complex, 27th Cross Rd, 4th T Block East, 4th Block, Jayanagar",1994.0,Diploma,['acting'],1.0
+394,394,Aimfill International,Bangalore,"Lakshmi Complex, 27th Cross Rd, 4th T Block East, 4th Block, Jayanagar",1994.0,PG Diploma,['acting'],2.0
+395,395,"Al-Ameen College of Arts, Science and Commerce",Bangalore,Hosur Road,1994.0,B.A.,"['journalism', 'political science', 'optional. english']",3.0
+396,396,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['journalism', 'english', 'political science']",3.0
+397,397,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['psychology', 'journalism', 'english']",3.0
+398,398,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1994.0,Diploma,['acting'],2.0
+399,399,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Bangalore,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1994.0,Diploma,['visual communication'],1.0
+401,401,AIMS Institutes,Bangalore,"1st cross, 1st stage, Peenya",1994.0,B.A.,"['journalism', 'psychology', 'optional english']",3.0
+402,402,Baldwin Womens Methodist College,Bangalore,"90, Richmond Road",1994.0,B.A.,"['journalism', 'political science', 'optional. english']",3.0
+403,403,Baldwin Womens Methodist College,Bangalore,"90, Richmond Road",1994.0,B.A.,[],3.0
+404,404,Center for Management Studies (Jain University) - CMS,Bangalore,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,B.A.,['journalism & mass communication'],3.0
+405,405,Center for Management Studies (Jain University) - CMS,Bangalore,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,M.A.,['journalism & mass communication'],2.0
+406,406,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['journalism', 'political science', 'english literature']",3.0
+407,407,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['journalism', 'psychology', 'computer science']",3.0
+408,408,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['psychology', 'english literature', 'journalism']",3.0
+409,409,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,M.A.,['journalism & mass communication'],2.0
+410,410,Kristu Jayanti College (Autonomous),Bangalore,"K. Narayanapura, Kothanur P.O.",1994.0,M.A.,[],2.0
+411,411,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",1994.0,B.A.,"['psychology', 'journalism', 'english']",3.0
+412,412,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",1994.0,M.A.,['journalism and communication'],2.0
+413,413,AAT College,Bangalore,Sampige Rd,1994.0,B.Sc.,['visual communication'],3.0
+414,414,AAT College,Bangalore,Sampige Rd,1994.0,M.B.A.,['media studies'],2.0
+415,415,Aimfill International,Bangalore,"Lakshmi Complex, 27th Cross Rd, 4th T Block East, 4th Block, Jayanagar",1994.0,Diploma,['acting'],1.0
+416,416,Aimfill International,Bangalore,"Lakshmi Complex, 27th Cross Rd, 4th T Block East, 4th Block, Jayanagar",1994.0,PG Diploma,['acting'],2.0
+417,417,"Al-Ameen College of Arts, Science and Commerce",Bangalore,Hosur Road,1994.0,B.A.,"['journalism', 'political science', 'optional. english']",3.0
+418,418,Indian Academy Degree College,Pune,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['journalism', 'english', 'political science']",3.0
+419,419,Indian Academy Degree College,Pune,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.A.,"['psychology', 'journalism', 'english']",3.0
+420,420,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Pune,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1994.0,Diploma,['acting'],2.0
+421,421,Indian Institute of Film and Animation (IIFA MULTIMEDIA),Pune,"#261, 80 Feet Main Road, Srinivasa Nagar, Hanumantha Nagar, Bankcolony, Bsk 1st Stage",1994.0,Diploma,['visual communication'],1.0
+423,423,AIMS Institutes,Pune,"1st cross, 1st stage, Peenya",1994.0,B.A.,"['journalism', 'psychology', 'optional english']",3.0
+424,424,Baldwin Womens Methodist College,Pune,"90, Richmond Road",1994.0,B.A.,"['journalism', 'political science', 'optional. english']",3.0
+425,425,Baldwin Womens Methodist College,Pune,"90, Richmond Road",1994.0,B.A.,[],3.0
+426,426,Center for Management Studies (Jain University) - CMS,Pune,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,B.A.,['journalism & mass communication'],3.0
+427,427,Center for Management Studies (Jain University) - CMS,Pune,"133, Lal Bagh Main Rd, Sampangi Rama Nagar",1994.0,M.A.,['journalism & mass communication'],2.0
+428,428,Kristu Jayanti College (Autonomous),Pune,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['journalism', 'political science', 'english literature']",3.0
+429,429,Kristu Jayanti College (Autonomous),Pune,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['journalism', 'psychology', 'computer science']",3.0
+430,430,Kristu Jayanti College (Autonomous),Pune,"K. Narayanapura, Kothanur P.O.",1994.0,B.A.,"['psychology', 'english literature', 'journalism']",3.0
+431,431,Kristu Jayanti College (Autonomous),Pune,"K. Narayanapura, Kothanur P.O.",1994.0,M.A.,['journalism & mass communication'],2.0
+432,432,Kristu Jayanti College (Autonomous),Pune,"K. Narayanapura, Kothanur P.O.",1994.0,M.A.,[],2.0
+433,433,Reva University,Pune,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",1994.0,B.A.,"['psychology', 'journalism', 'english']",3.0
+434,434,Reva University,Pune,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",1994.0,M.A.,['journalism and communication'],2.0
+435,435,AAT College,Pune,Sampige Rd,1994.0,B.Sc.,['visual communication'],3.0
+436,436,AAT College,Pune,Sampige Rd,1994.0,M.B.A.,['media studies'],2.0
+437,437,Aimfill International,Pune,"Lakshmi Complex, 27th Cross Rd, 4th T Block East, 4th Block, Jayanagar",1994.0,Diploma,['acting'],1.0
+438,438,Aimfill International,Pune,"Lakshmi Complex, 27th Cross Rd, 4th T Block East, 4th Block, Jayanagar",1994.0,PG Diploma,['acting'],2.0
+439,439,"Al-Ameen College of Arts, Science and Commerce",Pune,Hosur Road,1994.0,B.A.,"['journalism', 'political science', 'optional. english']",3.0
+440,440,Indian Academy Degree College,Bangalore,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,MBA,['master of business administration'],2.0
+470,470,MP Birla Institute of Management,Bangalore,"Bharatiya Vidya Bhavan, #43, Race Course Road",1999.0,MBA,['masters in business administration'],2.0
+471,471,New Horizon College of Engineering,Bangalore,"Kadubhisinahalli - Panathur, Outer Ring Rd.",2001.0,MBA,['master of business administration'],2.0
+563,563,AMC Engineering College,Bangalore,18th K.M. Bannerghatta Main Road,1999.0,MBA,['masters in business administration'],2.0
+564,565,Atria Institute of Technology,Kolkata,"ASKB Campus, 1st main,AGS colony, Anand Naga",2000.0,MBA,[],2.0
+565,566,Atria Institute of Technology,Kolkata,"ASKB Campus, 1st main,AGS colony, Anand Naga",2000.0,MBA,[],2.0
+566,567,Atria Institute of Technology,Kolkata,"ASKB Campus, 1st main,AGS colony, Anand Naga",2000.0,MBA,[],2.0
+567,568,Bangalore Institute of Technology,Kolkata,"KR Road, VV Puram",1979.0,MBA,[],2.0
+570,571,BIMS -Bangalore Institute of Management Studies,Kolkata,"#8/35, Mysore Road 8th Mile",2005.0,MBA,['master of business administration'],2.0
+575,576,Canara Bank School of Management Studies,Kolkata,"Central college campus, Palace Road, Bangalore University",1964.0,MBA,['masters in business administration in strategic financial management'],2.0
+576,577,Canara Bank School of Management Studies,Kolkata,"Central college campus, Palace Road, Bangalore University",1964.0,MBA,['masters in business administration in risk management'],2.0
+577,578,Canara Bank School of Management Studies,Kolkata,"Central college campus, Palace Road, Bangalore University",1964.0,MBA,['masters in business administration in financial products and engineering'],2.0
+578,579,Canara Bank School of Management Studies,Kolkata,"Central college campus, Palace Road, Bangalore University",1964.0,MBA,['masters in business administration in management'],2.0
+579,580,Canara Bank School of Management Studies,Kolkata,"Central college campus, Palace Road, Bangalore University",1964.0,MBA,['masters in business administration in investment management'],2.0
+580,581,Canara Bank School of Management Studies,Kolkata,"Central college campus, Palace Road, Bangalore University",1964.0,MBA,['masters in business administration in financial markets & services'],2.0
+581,582,Canara Bank School of Management Studies,Kolkata,"Central college campus, Palace Road, Bangalore University",1964.0,MBA,['masters in business administration in advanced financial management'],2.0
+582,583,Canara Bank School of Management Studies,Kolkata,"Central college campus, Palace Road, Bangalore University",1964.0,MBA,['masters in business administration in international financial institutions\r\nand markets'],2.0
+583,584,Community Institute of Management Studies,Kolkata,"9th Cross, 9th Main Road, Jayanagar 2nd Block",1960.0,MBA,[],2.0
+584,585,Community Institute of Management Studies,Kolkata,"9th Cross, 9th Main Road, Jayanagar 2nd Block",1960.0,MBA,[],2.0
+585,586,East Point College of Engineering & Technology,Kolkata,"Bidarahalli, Virgo Nagar Post",1999.0,MBA,[],2.0
+586,587,Gems B School,Kolkata,"Royal Cottage,The Bangalore Palace, Vasanth Nagar",2007.0,MBA,[],2.0
+587,588,Gems B School,Kolkata,"Royal Cottage,The Bangalore Palace, Vasanth Nagar",2007.0,MBA,[],2.0
+588,589,Gems B School,Kolkata,"Royal Cottage,The Bangalore Palace, Vasanth Nagar",2007.0,MBA,[],2.0
+589,590,Gems B School,Kolkata,"Royal Cottage,The Bangalore Palace, Vasanth Nagar",2007.0,MBA,[],2.0
+590,591,Gems B School,Kolkata,"Royal Cottage,The Bangalore Palace, Vasanth Nagar",2007.0,MBA,[],2.0
+591,592,Global Academy of Technology,Kolkata,"Ideal Homes Township, Raja Rajeshwari Nagar",2001.0,MBA,[],2.0
+592,593,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+593,594,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+594,595,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+595,596,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+596,597,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+597,598,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+598,599,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+599,600,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+600,601,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+601,602,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+602,603,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+603,604,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+604,605,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+605,606,"IBMR International Business Schools, Bangalore (IBMR-IBS)",Kolkata,"IBMR-IBS, # 1, 2nd Cross, 80 Feet Road, Koramangala",1999.0,MBA,[],2.0
+607,613,IIBS - International Institute of Business Studies,Kolkata,"2nd Main Road, 3rd Cross, Kanaka Nagar, Nagawara, RT Nagar Post",2008.0,MBA,"['masters in business administration - 2 years - ₹ 7', '45', '000/- total fees']",2.0
+624,634,Institute of Logistics & Aviation Management,Kolkata,"G-11, Ground Floor, Prestige Towers, Residency Road",2011.0,MBA,['masters in business administration in aviation & travel tourism management'],2.0
+625,635,Institute of Logistics & Aviation Management,Kolkata,"G-11, Ground Floor, Prestige Towers, Residency Road",2011.0,MBA,['masters in business administration in  logistics & supply chain management'],2.0
+626,636,Institute of Logistics & Aviation Management,Kolkata,"G-11, Ground Floor, Prestige Towers, Residency Road",2011.0,MBA,['masters in business administration in  banking'],2.0
+627,637,International Academy of Management & Entrepreneurship (IAME),Kolkata,"No. 152/2, Nisarga Campus, Udayapura Post, off Kanakapura Road",2007.0,MBA,[],2.0
+628,638,International Academy of Management & Entrepreneurship (IAME),Kolkata,"No. 152/2, Nisarga Campus, Udayapura Post, off Kanakapura Road",2007.0,MBA,[],2.0
+629,639,International Academy of Management & Entrepreneurship (IAME),Kolkata,"No. 152/2, Nisarga Campus, Udayapura Post, off Kanakapura Road",2007.0,MBA,[],2.0
+630,640,International Academy of Management & Entrepreneurship (IAME),Kolkata,"No. 152/2, Nisarga Campus, Udayapura Post, off Kanakapura Road",2007.0,MBA,[],2.0
+631,643,International School of Business & Media (ISBM),Kolkata,"Plot No. 241 Sompura Industrial Area, Niduvanda Village, Sompura Hobli, Nelamangala Taluk",2000.0,MBA,[],2.0
+632,644,International School of Business & Media (ISBM),Kolkata,"Plot No. 241 Sompura Industrial Area, Niduvanda Village, Sompura Hobli, Nelamangala Taluk",2000.0,MBA,[],2.0
+633,645,International School of Business & Media (ISBM),Kolkata,"Plot No. 241 Sompura Industrial Area, Niduvanda Village, Sompura Hobli, Nelamangala Taluk",2000.0,MBA,[],2.0
+634,646,International School of Management Sciences (ISMS),Kolkata,Kanakapura Main Road,2009.0,MBA,[],2.0
+635,647,International School of Management Sciences (ISMS),Kolkata,Kanakapura Main Road,2009.0,MBA,[],2.0
+636,648,International School of Management Sciences (ISMS),Kolkata,Kanakapura Main Road,2009.0,MBA,[],2.0
+637,649,IZee Business School,Kolkata,"#39, Electronic City Phase II, Electronic City",2009.0,MBA,[],2.0
+638,650,IZee Business School,Kolkata,"#39, Electronic City Phase II, Electronic City",2009.0,MBA,[],2.0
+639,651,IZee Business School,Kolkata,"#39, Electronic City Phase II, Electronic City",2009.0,MBA,[],2.0
+640,652,IZee Business School,Kolkata,"#39, Electronic City Phase II, Electronic City",2009.0,MBA,[],2.0
+641,653,IZee Business School,Kolkata,"#39, Electronic City Phase II, Electronic City",2009.0,MBA,[],2.0
+642,654,IZee Business School,Kolkata,"#39, Electronic City Phase II, Electronic City",2009.0,MBA,[],2.0
+643,655,IZee Business School,Kolkata,"#39, Electronic City Phase II, Electronic City",2009.0,MBA,[],2.0
+644,656,IZee Business School,Kolkata,"#39, Electronic City Phase II, Electronic City",2009.0,MBA,[],2.0
+645,657,IZee Business School,Kolkata,"#39, Electronic City Phase II, Electronic City",2009.0,MBA,[],2.0
+646,658,IZee Business School,Kolkata,"#39, Electronic City Phase II, Electronic City",2009.0,MBA,[],2.0
+647,659,IZee Business School,Kolkata,"#39, Electronic City Phase II, Electronic City",2009.0,MBA,[],2.0
+648,660,IZee Business School,Kolkata,"#39, Electronic City Phase II, Electronic City",2009.0,MBA,[],2.0
+649,661,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+650,662,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+651,663,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+652,664,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+653,665,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+654,666,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+655,667,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+656,668,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+657,669,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+658,670,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+659,671,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+660,672,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+661,673,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+662,674,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+663,675,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+664,676,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+665,677,Karnataka College of Management and Sciences,Kolkata,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,MBA,[],2.0
+666,678,Koshys Institute of Management Studies,Ahmedabad,"No.31/1, Kadusonnapana Halli, Hennur-Bagalur Road, Kannur",2003.0,MBA,[],2.0
+667,679,Koshys Institute of Management Studies,Ahmedabad,"No.31/1, Kadusonnapana Halli, Hennur-Bagalur Road, Kannur",2003.0,MBA,[],2.0
+668,680,Koshys Institute of Management Studies,Ahmedabad,"No.31/1, Kadusonnapana Halli, Hennur-Bagalur Road, Kannur",2003.0,MBA,[],2.0
+669,681,Koshys Institute of Management Studies,Ahmedabad,"No.31/1, Kadusonnapana Halli, Hennur-Bagalur Road, Kannur",2003.0,MBA,[],2.0
+670,682,Koshys Institute of Management Studies,Ahmedabad,"No.31/1, Kadusonnapana Halli, Hennur-Bagalur Road, Kannur",2003.0,MBA,[],2.0
+671,683,Koshys Institute of Management Studies,Ahmedabad,"No.31/1, Kadusonnapana Halli, Hennur-Bagalur Road, Kannur",2003.0,MBA,[],2.0
+672,684,Koshys Institute of Management Studies,Ahmedabad,"No.31/1, Kadusonnapana Halli, Hennur-Bagalur Road, Kannur",2003.0,MBA,[],2.0
+673,685,Koshys Institute of Management Studies,Ahmedabad,"No.31/1, Kadusonnapana Halli, Hennur-Bagalur Road, Kannur",2003.0,MBA,[],2.0
+674,686,KS School of Engineering and Management,Ahmedabad,"Mallasandra, Off Kanakapura Road",1999.0,MBA,[],2.0
+675,687,KS School of Engineering and Management,Ahmedabad,"Mallasandra, Off Kanakapura Road",1999.0,MBA,[],2.0
+676,688,KS School of Engineering and Management,Ahmedabad,"Mallasandra, Off Kanakapura Road",1999.0,MBA,[],2.0
+677,689,KS School of Engineering and Management,Ahmedabad,"Mallasandra, Off Kanakapura Road",1999.0,MBA,[],2.0
+678,690,KS School of Engineering and Management,Ahmedabad,"Mallasandra, Off Kanakapura Road",1999.0,MBA,[],2.0
+679,691,KS School of Engineering and Management,Ahmedabad,"Mallasandra, Off Kanakapura Road",1999.0,MBA,[],2.0
+680,692,KS School of Engineering and Management,Ahmedabad,"Mallasandra, Off Kanakapura Road",1999.0,MBA,[],2.0
+681,693,KS School of Engineering and Management,Ahmedabad,"Mallasandra, Off Kanakapura Road",1999.0,MBA,[],2.0
+682,694,KS School of Engineering and Management,Ahmedabad,"Mallasandra, Off Kanakapura Road",1999.0,MBA,[],2.0
+683,695,KS School of Engineering and Management,Ahmedabad,"Mallasandra, Off Kanakapura Road",1999.0,MBA,[],2.0
+684,696,M S Ramaiah University of Applied Sciences,Ahmedabad,MSR Nagar,2013.0,MBA,[],2.0
+685,697,M S Ramaiah University of Applied Sciences,Ahmedabad,MSR Nagar,2013.0,MBA,[],2.0
+686,698,M S Ramaiah University of Applied Sciences,Ahmedabad,MSR Nagar,2013.0,MBA,[],2.0
+687,699,M S Ramaiah University of Applied Sciences,Ahmedabad,MSR Nagar,2013.0,MBA,[],2.0
+722,763,T. John College,Ahmedabad,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,MBA,['masters in business administration in agri-business management'],2.0
+723,764,T. John College,Ahmedabad,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,MBA,['masters in business administration in bank management'],2.0
+724,765,T. John College,Ahmedabad,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,MBA,['masters in business administration in entrepreneurship'],2.0
+725,766,T. John College,Ahmedabad,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,MBA,['masters in business administration in finance'],2.0
+726,767,T. John College,Ahmedabad,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,MBA,['masters in business administration in human resource management'],2.0
+727,768,T. John College,Ahmedabad,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,MBA,['masters in business administration in information technology'],2.0
+728,769,T. John College,Ahmedabad,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,MBA,['masters in business administration in insurance & risk management'],2.0
+729,770,T. John College,Ahmedabad,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,MBA,['masters in business administration in international business'],2.0
+730,771,T. John College,Ahmedabad,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,MBA,['masters in business administration in management of ngo?s & npo?s'],2.0
+731,772,T. John College,Ahmedabad,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,MBA,['masters in business administration in manufacturing management'],2.0
+732,773,T. John College,Ahmedabad,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,MBA,['masters in business administration in marketing'],2.0
+733,774,TASMAC (Shut Down),Ahmedabad,N.A.,1994.0,MBA,[],2.0
+734,775,TASMAC (Shut Down),Ahmedabad,N.A.,1994.0,MBA,[],2.0
+735,776,TASMAC (Shut Down),Ahmedabad,N.A.,1994.0,MBA,[],2.0
+736,777,TASMAC (Shut Down),Ahmedabad,N.A.,1994.0,MBA,[],2.0
+737,778,TASMAC (Shut Down),Ahmedabad,N.A.,1994.0,MBA,[],2.0
+738,779,TASMAC (Shut Down),Ahmedabad,N.A.,1994.0,MBA,[],2.0
+761,832,FLAME University,Hyderabad,"Gat No. 1270, Lavale, Off. Pune Bangalore Highway, Pune - 412115",2007.0,M.B.A.,['communication management'],2.0
+762,833,FLAME University,Hyderabad,"Gat No. 1270, Lavale, Off. Pune Bangalore Highway, Pune - 412115",2007.0,M.B.A.,['master of business administration'],2.0
+763,864,"Christ (Deemed to be University), South, Bengaluru",Bangalore,"Hosur Road, Bengaluru, Karnataka",1994.0,BHM,['hotel management'],3.0
+764,865,"Institute of Hotel Management, Central, Bengaluru",Bangalore,"S.J. Polytechnic Campus, Seshadri Road, Bengaluru, Karnataka",1994.0,BSc,['hospitality and hotel administration'],3.0
+765,866,"Institute of Hotel Management, Central, Bengaluru",Bangalore,"S.J. Polytechnic Campus, Seshadri Road, Bengaluru, Karnataka",1994.0,Diploma,['bakery and confectionery'],1.0
+766,867,"Institute of Hotel Management, Central, Bengaluru",Bangalore,"S.J. Polytechnic Campus, Seshadri Road, Bengaluru, Karnataka",1994.0,Diploma,['food production'],1.0
+767,868,"Institute of Hotel Management, Central, Bengaluru",Bangalore,"S.J. Polytechnic Campus, Seshadri Road, Bengaluru, Karnataka",1994.0,MSc,['hospitality administration'],2.0
+768,869,"Administrative Management College, South, Bengaluru",Bangalore,"18th K.M., Bannerghatta Road , Bengaluru, Karnataka",1994.0,BHM,['hotel management'],3.0
+769,870,"IIFA Lancaster Degree College, West, Bengaluru",Bangalore,"Suvarna Jyothi Layout, Sir M Vishveshwaraiah Layout, Gnanabharathi post, Bengaluru, Karnataka",1994.0,BSc,['hotel management'],3.0
+770,871,"Garden City University, East, Bengaluru",Bangalore,"16th KM, Old Madras Road, Bengaluru, Karnataka",1994.0,BHM,['hotel management'],4.0
+771,872,"International Institute of Hotel Management - IIHM, East, Bengaluru",Bangalore,"SSK Chambers, B.M Kaval, H.A.L 2nd Stage, Indiranagar, Bengaluru, Karnataka",1994.0,Integrated UG Degree + Diploma,['integrated course'],3.0
+772,873,"AIMS Institutes, West, Bengaluru",Bangalore,"1st cross, 1st stage, Peenya, Bengaluru, Karnataka",1994.0,BHM,['hotel management'],3.0
+773,874,"AIMS Institutes, West, Bengaluru",Bangalore,"1st cross, 1st stage, Peenya, Bengaluru, Karnataka",1994.0,Certificate Course,['culinary arts of italian cuisine'],1.0
+774,875,"AIMS Institutes, West, Bengaluru",Bangalore,"1st cross, 1st stage, Peenya, Bengaluru, Karnataka",1994.0,Diploma,['culinary arts of italian cuisine'],1.0
+775,876,"Gems B School, Central, Bengaluru",Bangalore,"Royal Cottage, The Bangalore Palace, Vasanth Nagar, Bengaluru, Karnataka",1994.0,BHM,['hotel management'],3.0
+776,877,"Gems B School, Central, Bengaluru",Bangalore,"Royal Cottage, The Bangalore Palace, Vasanth Nagar, Bengaluru, Karnataka",1994.0,MBA,['hospitality and travel tourism'],2.0
+777,878,"Academy of Pastry and Culinary Arts - APCA, South, Bengaluru",Bangalore,"1st Block, Sarjapur Main Road, Jakkasandra, Koramangala, Bengaluru, Karnataka",1994.0,Diploma,['culinary arts'],1.0
+778,879,"Academy of Pastry and Culinary Arts - APCA, South, Bengaluru",Bangalore,"1st Block, Sarjapur Main Road, Jakkasandra, Koramangala, Bengaluru, Karnataka",1994.0,Diploma,['pastry arts'],1.0
+779,880,"Academy of Pastry and Culinary Arts - APCA, South, Bengaluru",Bangalore,"1st Block, Sarjapur Main Road, Jakkasandra, Koramangala, Bengaluru, Karnataka",1994.0,Certificate Course,['pastry arts'],1.0
+780,881,"Academy of Pastry and Culinary Arts - APCA, South, Bengaluru",Bangalore,"1st Block, Sarjapur Main Road, Jakkasandra, Koramangala, Bengaluru, Karnataka",1994.0,Diploma,['culinary arts'],1.0
+781,882,"Chennais Amirta International Institute Of Hotel Management, West, Bengaluru",Bangalore,"60 Ft Main Rd, RR Nagar, Bengaluru, Karnataka",1994.0,BSc,['hotel management'],3.0
+782,883,"Chennais Amirta International Institute Of Hotel Management, West, Bengaluru",Bangalore,"60 Ft Main Rd, RR Nagar, Bengaluru, Karnataka",1994.0,Diploma,['food production'],1.0
+783,884,"Chennais Amirta International Institute Of Hotel Management, West, Bengaluru",Bangalore,"60 Ft Main Rd, RR Nagar, Bengaluru, Karnataka",1994.0,Diploma,['hotel management and catering science'],3.0
+784,885,"ASK Institute of Hospitality Management and Culinary Arts - ASKIHMCA, South, Bengaluru",Bangalore,"Singasandra, Hosur Road , Bengaluru, Karnataka",1994.0,Diploma,['bakery and patisserie pastry arts'],1.0
+785,886,"ASK Institute of Hospitality Management and Culinary Arts - ASKIHMCA, South, Bengaluru",Bangalore,"Singasandra, Hosur Road , Bengaluru, Karnataka",1994.0,Diploma,['culinary arts and patisserie'],1.0
+786,887,"Lavonne Academy of Baking Science and Pastry Arts, East, Bengaluru",Bangalore,"3rd Cross, Domlur 2nd Stage , Bengaluru, Karnataka",1994.0,Certificate Course,['baking and patisserie'],1.0
+787,888,"Lavonne Academy of Baking Science and Pastry Arts, East, Bengaluru",Bangalore,"3rd Cross, Domlur 2nd Stage , Bengaluru, Karnataka",1994.0,Diploma,['patisserie'],1.0
+788,889,"MS Ramaiah University of Applied Sciences - RUAS, West, Bengaluru",Bangalore,"MSR Nagar, Bengaluru, Karnataka",1994.0,BHM,['hotel management'],3.0
+789,890,"MS Ramaiah University of Applied Sciences - RUAS, West, Bengaluru",Bangalore,"MSR Nagar, Bengaluru, Karnataka",1994.0,BVoc,['culinary operations'],3.0
+790,891,"MS Ramaiah University of Applied Sciences - RUAS, West, Bengaluru",Bangalore,"MSR Nagar, Bengaluru, Karnataka",1994.0,MBA,['hospitality management'],2.0
+791,892,"Bangalore Culinary Academy
+, North, Bengaluru",Bangalore,"11th Cross, Bhuvaneshwari Nagar, Hebbal Kempapura, Bengaluru, Karnataka",1994.0,Diploma,['culinary arts\r\nand food production'],1.0
+792,893,"Bangalore Culinary Academy
+, North, Bengaluru",Bangalore,"11th Cross, Bhuvaneshwari Nagar, Hebbal Kempapura, Bengaluru, Karnataka",1994.0,Diploma,['international patisserie and confectionary'],1.0
+793,894,"AIMSENRICH Global Education Pvt. Ltd., West, Bengaluru",Bangalore,"1st Cross, 1st Stage, Peenya , Bengaluru, Karnataka",1994.0,Certificate Course,['fine dining professional service'],1.0
+795,896,"AIMSENRICH Global Education Pvt. Ltd., West, Bengaluru",Bangalore,"1st Cross, 1st Stage, Peenya , Bengaluru, Karnataka",1994.0,Diploma,['food and beverage service'],1.0
+796,897,Patel Law College,Bangalore,"Kariyammana Agrahara, Bellandur Post",2006.0,"B.Com.,LL.B.",['integrated b.com and law'],5.0
+797,898,Patel Law College,Bangalore,"Kariyammana Agrahara, Bellandur Post",2006.0,LL.B.,['law'],3.0
+798,899,M.S. Ramaiah College of Law,Bangalore,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+799,900,M.S. Ramaiah College of Law,Bangalore,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,"B.B.A., LL.B.",['integrated b.b.a. and law'],5.0
+800,901,M.S. Ramaiah College of Law,Bangalore,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,"B.Com.,LL.B.",['integrated b.com and law'],5.0
+801,902,M.S. Ramaiah College of Law,Bangalore,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,Certificate Course,['human rights law'],1.0
+802,903,M.S. Ramaiah College of Law,Bangalore,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,LL.B.,['law'],3.0
+803,904,M.S. Ramaiah College of Law,Bangalore,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,Post Graduate Diploma,['cyber law and information technology'],1.0
+804,905,National Law School Of India University,Bangalore,Nagarabhavi,1987.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+806,907,National Law School Of India University,Bangalore,Nagarabhavi,1987.0,LL.M.,['master of laws'],1.0
+807,908,National Law School Of India University,Bangalore,Nagarabhavi,1987.0,M.P.P.,"[""master's programme in public policy""]",2.0
+808,909,National Law School Of India University,Bangalore,Nagarabhavi,1987.0,Ph.D.,['law'],2.0
+809,910,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+810,911,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,"B.B.A., LL.B.",['integrated b.b.a. and law'],5.0
+811,912,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,LL.M.,['business and corporate law'],1.0
+812,913,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Ph.D.,['legal studies'],3.0
+813,914,Al-Ameen College of Law,Bangalore,Hosur Road,1991.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+814,915,Al-Ameen College of Law,Bangalore,Hosur Road,1991.0,LL.B.,['law'],3.0
+815,916,Annamalai University - Directorate of Distance Education,Bangalore,"547/1, RV Road",1994.0,LL.B.,['law'],2.0
+816,917,Arunodaya Institute of Legal Studies,Bangalore,"#57,80 Feet Ring Road, Mariyappanapalya, Jnana Bharathi Post",2006.0,LL.B.,['law'],3.0
+817,918,Azim Premji University,Bangalore,"Survey No 66, Burugunte Village, Bikkanahalli Main Road, Sarjapura",2010.0,LL.M.,['law and development'],1.0
+818,919,Bangalore Institute of Legal Studies,Bangalore,"Vijaya College Campus, RV Road, Basavanagudi",1993.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+819,920,BES College of Law,Bangalore,"16th main, 4th block,  Jayanagar",1997.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+820,921,BES College of Law,Bangalore,"16th main, 4th block,  Jayanagar",1997.0,LL.B.,['law'],3.0
+821,922,Patel Law College,Bangalore,"Kariyammana Agrahara, Bellandur Post",2006.0,"B.Com.,LL.B.",['integrated b.com and law'],5.0
+822,923,Patel Law College,Bangalore,"Kariyammana Agrahara, Bellandur Post",2006.0,LL.B.,['law'],3.0
+823,924,M.S. Ramaiah College of Law,Bangalore,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+824,925,M.S. Ramaiah College of Law,Bangalore,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,"B.B.A., LL.B.",['integrated b.b.a. and law'],5.0
+825,926,M.S. Ramaiah College of Law,Bangalore,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,"B.Com.,LL.B.",['integrated b.com and law'],5.0
+826,927,M.S. Ramaiah College of Law,Bangalore,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,Certificate Course,['human rights law'],1.0
+827,928,M.S. Ramaiah College of Law,Bangalore,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,LL.B.,['law'],3.0
+828,929,M.S. Ramaiah College of Law,Bangalore,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,Post Graduate Diploma,['cyber law and information technology'],1.0
+829,930,National Law School Of India University,Bangalore,Nagarabhavi,1987.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+831,932,National Law School Of India University,Bangalore,Nagarabhavi,1987.0,LL.M.,['master of laws'],1.0
+832,933,National Law School Of India University,Bangalore,Nagarabhavi,1987.0,M.P.P.,"[""master's programme in public policy""]",2.0
+833,934,National Law School Of India University,Bangalore,Nagarabhavi,1987.0,Ph.D.,['law'],2.0
+834,935,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+835,936,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,"B.B.A., LL.B.",['integrated b.b.a. and law'],5.0
+836,937,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,LL.M.,['business and corporate law'],1.0
+837,938,Reva University,Bangalore,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Ph.D.,['legal studies'],3.0
+838,939,Al-Ameen College of Law,Bangalore,Hosur Road,1991.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+839,940,Al-Ameen College of Law,Bangalore,Hosur Road,1991.0,LL.B.,['law'],3.0
+840,941,Annamalai University - Directorate of Distance Education,Bangalore,"547/1, RV Road",1994.0,LL.B.,['law'],2.0
+841,942,Arunodaya Institute of Legal Studies,Bangalore,"#57,80 Feet Ring Road, Mariyappanapalya, Jnana Bharathi Post",2006.0,LL.B.,['law'],3.0
+842,943,Azim Premji University,Bangalore,"Survey No 66, Burugunte Village, Bikkanahalli Main Road, Sarjapura",2010.0,LL.M.,['law and development'],1.0
+843,944,Bangalore Institute of Legal Studies,Bangalore,"Vijaya College Campus, RV Road, Basavanagudi",1993.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+844,945,BES College of Law,Bangalore,"16th main, 4th block,  Jayanagar",1997.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+845,946,BES College of Law,Bangalore,"16th main, 4th block,  Jayanagar",1997.0,LL.B.,['law'],3.0
+846,947,Patel Law College,India,"Kariyammana Agrahara, Bellandur Post",2006.0,"B.Com.,LL.B.",['integrated b.com and law'],5.0
+847,948,Patel Law College,India,"Kariyammana Agrahara, Bellandur Post",2006.0,LL.B.,['law'],3.0
+848,949,M.S. Ramaiah College of Law,India,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+849,950,M.S. Ramaiah College of Law,India,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,"B.B.A., LL.B.",['integrated b.b.a. and law'],5.0
+850,951,M.S. Ramaiah College of Law,India,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,"B.Com.,LL.B.",['integrated b.com and law'],5.0
+851,952,M.S. Ramaiah College of Law,India,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,Certificate Course,['human rights law'],1.0
+852,953,M.S. Ramaiah College of Law,India,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,LL.B.,['law'],3.0
+853,954,M.S. Ramaiah College of Law,India,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,Post Graduate Diploma,['cyber law and information technology'],1.0
+854,955,National Law School Of India University,India,Nagarabhavi,1987.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+856,957,National Law School Of India University,India,Nagarabhavi,1987.0,LL.M.,['master of laws'],1.0
+857,958,National Law School Of India University,India,Nagarabhavi,1987.0,M.P.P.,"[""master's programme in public policy""]",2.0
+858,959,National Law School Of India University,India,Nagarabhavi,1987.0,Ph.D.,['law'],2.0
+859,960,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+860,961,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,"B.B.A., LL.B.",['integrated b.b.a. and law'],5.0
+861,962,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,LL.M.,['business and corporate law'],1.0
+862,963,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Ph.D.,['legal studies'],3.0
+863,964,Al-Ameen College of Law,India,Hosur Road,1991.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+864,965,Al-Ameen College of Law,India,Hosur Road,1991.0,LL.B.,['law'],3.0
+865,966,Annamalai University - Directorate of Distance Education,India,"547/1, RV Road",1994.0,LL.B.,['law'],2.0
+866,967,Arunodaya Institute of Legal Studies,India,"#57,80 Feet Ring Road, Mariyappanapalya, Jnana Bharathi Post",2006.0,LL.B.,['law'],3.0
+867,968,Azim Premji University,India,"Survey No 66, Burugunte Village, Bikkanahalli Main Road, Sarjapura",2010.0,LL.M.,['law and development'],1.0
+868,969,Bangalore Institute of Legal Studies,Bangalore,"Vijaya College Campus, RV Road, Basavanagudi",1993.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+869,970,BES College of Law,India,"16th main, 4th block,  Jayanagar",1997.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+870,971,BES College of Law,India,"16th main, 4th block,  Jayanagar",1997.0,LL.B.,['law'],3.0
+871,972,Patel Law College,India,"Kariyammana Agrahara, Bellandur Post",2006.0,"B.Com.,LL.B.",['integrated b.com and law'],5.0
+872,973,Patel Law College,India,"Kariyammana Agrahara, Bellandur Post",2006.0,LL.B.,['law'],3.0
+873,974,M.S. Ramaiah College of Law,India,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+874,975,M.S. Ramaiah College of Law,India,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,"B.B.A., LL.B.",['integrated b.b.a. and law'],5.0
+875,976,M.S. Ramaiah College of Law,India,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,"B.Com.,LL.B.",['integrated b.com and law'],5.0
+876,977,M.S. Ramaiah College of Law,India,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,Certificate Course,['human rights law'],1.0
+877,978,M.S. Ramaiah College of Law,India,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,LL.B.,['law'],3.0
+878,979,M.S. Ramaiah College of Law,India,"Multipurpose Block, MSRIT Campus, Gate No.8 or 10, MSR Nagar",1995.0,Post Graduate Diploma,['cyber law and information technology'],1.0
+879,980,National Law School Of India University,India,Nagarabhavi,1987.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+881,982,National Law School Of India University,India,Nagarabhavi,1987.0,LL.M.,['master of laws'],1.0
+882,983,National Law School Of India University,India,Nagarabhavi,1987.0,M.P.P.,"[""master's programme in public policy""]",2.0
+883,984,National Law School Of India University,India,Nagarabhavi,1987.0,Ph.D.,['law'],2.0
+884,985,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+885,986,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,"B.B.A., LL.B.",['integrated b.b.a. and law'],5.0
+886,987,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,LL.M.,['business and corporate law'],1.0
+887,988,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,Ph.D.,['legal studies'],3.0
+888,989,Al-Ameen College of Law,India,Hosur Road,1991.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+889,990,Al-Ameen College of Law,India,Hosur Road,1991.0,LL.B.,['law'],3.0
+890,991,Annamalai University - Directorate of Distance Education,India,"547/1, RV Road",1994.0,LL.B.,['law'],2.0
+891,992,Arunodaya Institute of Legal Studies,India,"#57,80 Feet Ring Road, Mariyappanapalya, Jnana Bharathi Post",2006.0,LL.B.,['law'],3.0
+892,993,Azim Premji University,India,"Survey No 66, Burugunte Village, Bikkanahalli Main Road, Sarjapura",2010.0,LL.M.,['law and development'],1.0
+893,994,Bangalore Institute of Legal Studies,Bangalore,"Vijaya College Campus, RV Road, Basavanagudi",1993.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+894,995,BES College of Law,India,"16th main, 4th block,  Jayanagar",1997.0,"B.A., LL.B.",['integrated b.a. and law'],5.0
+895,996,BES College of Law,India,"16th main, 4th block,  Jayanagar",1997.0,LL.B.,['law'],3.0
+896,1029,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['aerospace engineering'],4.0
+897,1030,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['artificial intelligence and data science'],4.0
+898,1031,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['artificial intelligence and machine learning'],4.0
+899,1032,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['biotechnology'],4.0
+900,1033,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['chemical engineering'],4.0
+901,1034,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering'],4.0
+902,1035,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (data science)'],4.0
+903,1036,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (iot and cyber security)'],4.0
+904,1037,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['electrical and electronics engineering'],4.0
+905,1038,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and communication engineering'],4.0
+906,1039,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['industrial engineering and management'],4.0
+907,1040,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['mechanical engineering'],4.0
+908,1041,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['aerospace engineering'],4.0
+909,1042,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['artificial intelligence and data science'],4.0
+910,1043,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['artificial intelligence and machine learning'],4.0
+911,1044,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['biotechnology'],4.0
+912,1045,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['chemical engineering'],4.0
+913,1046,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['civil engineering'],4.0
+914,1047,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering'],4.0
+915,1048,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (artificial intelligence and machine learning)'],4.0
+916,1049,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (cyber security)'],4.0
+917,1050,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['electrical and electronics engineering'],4.0
+918,1051,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and communication engineering'],4.0
+919,1052,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and instrumentation engineering'],4.0
+920,1053,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and telecommunication engineering'],4.0
+921,1054,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['industrial engineering and management'],4.0
+922,1055,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['information science and engineering'],4.0
+923,1056,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['mechanical engineering'],4.0
+924,1057,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['medical electronics engineering'],4.0
+925,1058,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['aerospace engineering'],4.0
+926,1059,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['artificial intelligence and machine learning'],4.0
+927,1060,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['biotechnology'],4.0
+928,1061,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['chemical engineering'],4.0
+929,1062,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['civil engineering'],4.0
+930,1063,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering'],4.0
+931,1064,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (cyber security)'],4.0
+932,1065,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (data science)'],4.0
+933,1066,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['electrical and electronics engineering'],4.0
+934,1067,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and communication engineering'],4.0
+935,1068,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and instrumentation engineering'],4.0
+936,1069,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['industrial engineering and management'],4.0
+937,1070,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['information science and engineering'],4.0
+938,1071,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['mechanical engineering'],4.0
+939,1072,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['aeronautical engineering'],4.0
+940,1073,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['artificial intelligence and machine learning'],4.0
+941,1074,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['automobile engineering'],4.0
+942,1075,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['biotechnology'],4.0
+943,1076,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['chemical engineering'],4.0
+944,1077,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['civil engineering'],4.0
+945,1078,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and business systems'],4.0
+946,1079,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering'],4.0
+947,1080,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (cyber security)'],4.0
+948,1081,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['electrical and electronics engineering'],4.0
+949,1082,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and communication engineering'],4.0
+950,1083,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and telecommunication engineering'],4.0
+951,1084,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['information science and engineering'],4.0
+952,1085,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['mechanical engineering'],4.0
+953,1086,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['medical electronics engineering'],4.0
+954,1095,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['aerospace engineering'],4.0
+955,1096,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['artificial intelligence and data science'],4.0
+956,1097,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['artificial intelligence and machine learning'],4.0
+957,1098,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['biotechnology'],4.0
+958,1099,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['chemical engineering'],4.0
+959,1100,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering'],4.0
+960,1101,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (data science)'],4.0
+961,1102,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (iot and cyber security)'],4.0
+962,1103,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['electrical and electronics engineering'],4.0
+963,1104,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and communication engineering'],4.0
+964,1105,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['industrial engineering and management'],4.0
+965,1106,"BMS College of Engineering, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BE/BTech,['mechanical engineering'],4.0
+966,1112,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['aerospace engineering'],4.0
+967,1113,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['artificial intelligence and data science'],4.0
+968,1114,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['artificial intelligence and machine learning'],4.0
+969,1115,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['biotechnology'],4.0
+970,1116,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['chemical engineering'],4.0
+971,1117,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['civil engineering'],4.0
+972,1118,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering'],4.0
+973,1119,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (artificial intelligence and machine learning)'],4.0
+974,1120,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (cyber security)'],4.0
+975,1121,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['electrical and electronics engineering'],4.0
+976,1122,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and communication engineering'],4.0
+977,1123,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and instrumentation engineering'],4.0
+978,1124,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and telecommunication engineering'],4.0
+979,1125,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['industrial engineering and management'],4.0
+980,1126,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['information science and engineering'],4.0
+981,1127,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['mechanical engineering'],4.0
+982,1128,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BE/BTech,['medical electronics engineering'],4.0
+983,1129,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['aerospace engineering'],4.0
+984,1130,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['artificial intelligence and machine learning'],4.0
+985,1131,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['biotechnology'],4.0
+986,1132,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['chemical engineering'],4.0
+987,1133,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['civil engineering'],4.0
+988,1134,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering'],4.0
+989,1135,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (cyber security)'],4.0
+990,1136,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (data science)'],4.0
+991,1137,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['electrical and electronics engineering'],4.0
+992,1138,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and communication engineering'],4.0
+993,1139,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and instrumentation engineering'],4.0
+994,1140,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['industrial engineering and management'],4.0
+995,1141,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['information science and engineering'],4.0
+996,1142,"RV College of Engineering, Bengaluru",Bangalore,"R V Vidyanikethan Post, Mysuru Road , Bengaluru, Karnataka",1994.0,BE/BTech,['mechanical engineering'],4.0
+997,1143,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['aeronautical engineering'],4.0
+998,1144,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['artificial intelligence and machine learning'],4.0
+999,1145,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['automobile engineering'],4.0
+1000,1146,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['biotechnology'],4.0
+1001,1147,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['chemical engineering'],4.0
+1002,1148,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['civil engineering'],4.0
+1003,1149,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and business systems'],4.0
+1004,1150,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering'],4.0
+1005,1151,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['computer science and engineering (cyber security)'],4.0
+1006,1152,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['electrical and electronics engineering'],4.0
+1007,1153,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and communication engineering'],4.0
+1008,1154,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['electronics and telecommunication engineering'],4.0
+1009,1155,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['information science and engineering'],4.0
+1010,1156,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['mechanical engineering'],4.0
+1011,1157,"Dayananda Sagar College of Engineering, Bengaluru",Bangalore,"Shavige Malleshwara Hills, 91st Main Rd, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BE/BTech,['medical electronics engineering'],4.0
+1012,1182,"MS Ramaiah Institute of Technology, Bengaluru",Bangalore,"MSR Nagar, MSRIT Post, Bengaluru, Karnataka",1994.0,BArch,['architecture'],5.0
+1013,1184,"BMS College Of Architecture, Bengaluru",Bangalore,"Bull Temple Road, Bengaluru, Karnataka",1994.0,BArch,['architecture'],5.0
+1014,1185,"Dayananda Sagar School of Architecture, Bengaluru",Bangalore,"Shavige Malleshwara Hills, Kumaraswamy Layout, Bengaluru, Karnataka",1994.0,BArch,['architecture'],5.0
+1015,1193,Nitte Meenakshi Institute of Technology (NMIT),India,"NITTE Campus, BSF Campus, Yelahanka",1979.0,M.C.A.,['computer applications'],3.0
+1016,1194,Indian Academy Degree College,India,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.C.A.,['computer applications'],3.0
+1017,1195,Indian Academy Degree College,India,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1018,1196,Indian Academy Degree College,India,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.Sc.,"['computer science', 'mathematics', 'statistics']",3.0
+1019,1197,Indian Academy Degree College,India,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1020,1198,Indian Academy Degree College,India,"Hennur cross, Hennur Main Road, Kalyan Nagar",1994.0,M.Sc.,['computer science'],2.0
+1021,1199,AIMS Institutes,India,"1st cross, 1st stage, Peenya",1994.0,B.C.A.,['computer applications'],3.0
+1022,1200,AIMS Institutes,India,"1st cross, 1st stage, Peenya",1994.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1023,1201,AIMS Institutes,India,"1st cross, 1st stage, Peenya",1994.0,M.C.A.,['computer applications'],3.0
+1024,1202,Baldwin Womens Methodist College,India,"90, Richmond Road",1995.0,B.C.A.,['computer applications'],3.0
+1025,1203,BMS Institute of Technology and Management,India,"Doddaballapur Main Road, Avalahalli, Yelahanka",2002.0,M.C.A.,['computer applications'],3.0
+1026,1204,CMR Institute of Technology,India,"132, AECS Layout, ITPL Main Road, Kundalahalli",2000.0,M.C.A.,['computer applications'],3.0
+1027,1205,Don Bosco Institute of Management Studies and Computer Applications,India,"Kumbalgudu, Mysore Road",2001.0,B.C.A.,['computer applications'],3.0
+1028,1206,East West Institute of Technology,India,"Off Magadi Road, Vishwaneedam Post",2001.0,M.C.A.,['computer applications'],3.0
+1029,1207,Kristu Jayanti College (Autonomous),India,"K. Narayanapura, Kothanur P.O.",1999.0,B.C.A.,['computer applications'],3.0
+1030,1208,Kristu Jayanti College (Autonomous),India,"K. Narayanapura, Kothanur P.O.",1999.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1031,1209,Kristu Jayanti College (Autonomous),India,"K. Narayanapura, Kothanur P.O.",1999.0,B.Sc.,"['computer science', 'mathematics', 'statistics']",3.0
+1032,1210,Kristu Jayanti College (Autonomous),India,"K. Narayanapura, Kothanur P.O.",1999.0,M.C.A.,['computer applications'],3.0
+1033,1211,MS Ramaiah Institute of Technology,India,"MSRIT Post, MSR Nagar",1962.0,M.C.A.,['computer applications'],3.0
+1034,1212,New Horizon College of Engineering,India,"Kadubhisinahalli - Panathur, Outer Ring Rd.",2001.0,M.C.A.,['computer applications'],3.0
+1035,1213,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,B.C.A.,['computer applications'],3.0
+1036,1214,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,B.S.,['computer science (with specialization in cloud computing and big data)'],4.0
+1037,1215,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,B.Sc.,"['computer science', 'mathematics', 'statistics']",3.0
+1038,1216,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,M.C.A.,['computer applications'],3.0
+1039,1217,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,M.S.,['computer science'],2.0
+1040,1218,Reva University,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2013.0,M.Sc.,['computer science'],2.0
+1041,1219,RNS Institute of Technology,India,"RNS Institute of Technology, Rajarajeshwarinagar post,  Channasandra",2001.0,M.C.A.,['computer applications'],3.0
+1042,1220,RV College of Engineering,India,"RV Vidyanikethan Post, Mysuru Road",1963.0,M.C.A.,['computer applications'],3.0
+1043,1221,Sir M Visvesvaraya Institute of Technology,India,"Krishnadeveraya Nagar, Hunasamaranahalli, International Airport Road, Via-Yelahanka",1986.0,M.C.A.,['computer applications'],3.0
+1044,1222,Acharya Bangalore B School,Bangalore,"Andrahalli Main Road, Off Magadi Road",2008.0,B.C.A.,['computer applications'],3.0
+1045,1223,Acharya Institute of Graduate Studies,India,Acharya Dr. Sarvepalli Radhakrishnan Road,2005.0,B.C.A.,['computer applications'],3.0
+1046,1224,Acharya Institute of Graduate Studies,India,Acharya Dr. Sarvepalli Radhakrishnan Road,2005.0,M.C.A.,['computer applications'],3.0
+1047,1225,Adarsh Institute of Management & Information Technology,India,"5, Devanathachar Street, 5th Main, Chamarajpet",1971.0,M.C.A.,['computer applications'],3.0
+1048,1226,Administrative Management College,India,"18th K.M., Bannerghatta Road",1987.0,B.C.A.,['computer applications'],3.0
+1049,1227,Administrative Management College,India,"18th K.M., Bannerghatta Road",1987.0,M.C.A.,['computer applications'],3.0
+1050,1228,"Al-Ameen College of Arts, Science and Commerce",India,Hosur Road,1968.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1051,1229,"Al-Ameen College of Arts, Science and Commerce",India,Hosur Road,1968.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1052,1232,AMC Engineering College,India,18th K.M. Bannerghatta Main Road,1999.0,M.C.A.,['computer applications'],3.0
+1053,1233,Annamalai University - Directorate of Distance Education,India,"547/1, RV Road",1994.0,B.C.A.,['computer applications'],3.0
+1054,1234,Annamalai University - Directorate of Distance Education,India,"547/1, RV Road",1994.0,M.C.A.,['computer applications'],3.0
+1055,1235,Annamalai University - Directorate of Distance Education,India,"547/1, RV Road",1994.0,M.Sc.,['information technology'],3.0
+1056,1236,Bangalore Institute of Technology,Bangalore,"KR Road, VV Puram",1979.0,M.C.A.,['computer applications'],3.0
+1057,1237,Bangalore University,Bangalore,"Jnanbharathi Campus, Mysore Road",1964.0,B.Sc.,['computer applications'],3.0
+1058,1239,BIMS -Bangalore Institute of Management Studies,Bangalore,"#8/35, Mysore Road 8th Mile",2005.0,B.C.A.,['computer applications'],3.0
+1059,1240,Bishop Cotton Womens Christian College,India,"3rd Cross, CSI Compound, Mission Road",1985.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1060,1241,BMS College for Women,India,"Bugle rock road, Basavanagudi",1964.0,B.C.A.,['computer applications'],3.0
+1061,1242,BMS College for Women,India,"Bugle rock road, Basavanagudi",1964.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1062,1243,BMS College of Engineering,India,Bull Temple Road,1946.0,M.C.A.,['computer applications'],3.0
+1063,1244,Brindavan College,India,"Yelahanka, Bagalur Main Rd, Dwarka Nagar",1993.0,B.C.A.,['computer applications'],3.0
+1064,1245,Brindavan College,India,"Yelahanka, Bagalur Main Rd, Dwarka Nagar",1993.0,M.C.A.,['computer applications'],3.0
+1065,1246,Brindavan College of Engineering,India,"Yelahanka, Bagalur Main Rd, Dwarka Nagar",1993.0,M.C.A.,['computer applications'],3.0
+1066,1247,Cambridge Institute of Technology,India,K.R. Puram,2007.0,M.C.A.,['computer applications'],3.0
+1067,1248,Christ (Deemed to be University),India,Hosur Road,1969.0,B.C.A.,['computer applications'],3.0
+1068,1249,Christ (Deemed to be University),India,Hosur Road,1969.0,M.C.A.,['computer applications'],3.0
+1069,1250,CMR Institute of Management Studies,India,"No.5, Bhuvanagiri, OMBR Layout",1996.0,B.C.A.,['computer applications'],3.0
+1070,1251,CMR University,India,"Bagalur Main Road, Chagalahatti",2013.0,B.C.A.,['computer applications'],3.0
+1071,1252,Community Institute of Commerce and Management Studies,India,"9th cross, 9th main, 2nd Block, Jayanagar",1956.0,B.C.A.,['computer applications'],3.0
+1072,1253,Dayananda Sagar Academy Of Technology And Management,India,"Udayapura, Kanakapura Road",2011.0,M.C.A.,['computer applications'],3.0
+1073,1254,Dayananda Sagar Business Academy,India,"Shavige Malleshwara Hills, Kumaraswamy Layout, Bangalore 560078",1994.0,B.C.A.,['computer applications'],3.0
+1074,1255,Dayananda Sagar University,India,"Shavige Malleshwara Hills, Kumaraswamy layout",2014.0,B.C.A.,['computer applications'],3.0
+1075,1256,Dr. Ambedkar Institute of Technology,India,"Outer Ring Road, Mallathahally, Jnanabharathi Campus",1980.0,M.C.A.,['computer applications'],3.0
+1076,1257,Ebenezer Group Of Institutions,India,"Ebenezer Nagar, 1st Main Rd, Kothanur Post",2003.0,B.C.A.,['computer applications'],3.0
+1077,1258,Garden City University,India,"16th KM, Old Madras Road",1992.0,B.C.A.,['computer applications'],3.0
+1078,1259,Garden City University,India,"16th KM, Old Madras Road",1992.0,M.C.A.,['computer applications'],3.0
+1079,1260,IFIM College,India,"KIADB Industrial Area, Electronics City Phase 1",2009.0,B.C.A.,['computer applications'],3.0
+1080,1261,IIBS - International Institute of Business Studies,India,"2nd Main Road, 3rd Cross, Kanaka Nagar, Nagawara, RT Nagar Post",2008.0,B.C.A.,['computer applications'],3.0
+1081,1262,Indira Gandhi National Open University - IGNOU,India,"BMTC Old Divisional Office (South Ground Floor), Shanti Nagar",1985.0,B.C.A.,['computer applications'],3.0
+1082,1263,Institute of Business Management & Technology,India,"#298, 100 Feet Ring Road, 4th Phase, 7th Block Extension, Banashankari-3rd Stage",1999.0,B.C.A.,['computer applications'],3.0
+1083,1265,Jyoti Nivas College (Autonomous),India,"Koramangala, Hosur Road",1966.0,B.C.A.,['computer applications'],3.0
+1084,1266,Jyoti Nivas College (Autonomous),India,"Koramangala, Hosur Road",1966.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1085,1267,Jyoti Nivas College (Autonomous),India,"Koramangala, Hosur Road",1966.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1086,1268,Jyoti Nivas College (Autonomous),India,"Koramangala, Hosur Road",1966.0,M.C.A.,['computer applications'],3.0
+1087,1269,Karnataka College of Management and Sciences,India,"Thirumenahalli, Hegde Nagar Main Road, Yelahanka Hobli",2003.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1088,1270,KLES S Nijalingappa College,India,"No 1040, II Block, Rajajinagar",1963.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1089,1271,KLES S Nijalingappa College,India,"No 1040, II Block, Rajajinagar",1963.0,M.C.A.,['computer applications'],3.0
+1090,1272,Krupanidhi Degree College,India,"12/1, Chikka Bellandur, Carmelaram Post, Varthur Hobli, off Sarjapur Road",2001.0,B.C.A.,['computer applications'],3.0
+1091,1273,Krupanidhi Degree College,India,"12/1, Chikka Bellandur, Carmelaram Post, Varthur Hobli, off Sarjapur Road",2001.0,M.C.A.,['computer applications'],3.0
+1092,1274,Lowry Memorial College,India,Dooravaninagar,1998.0,B.C.A.,['computer applications'],3.0
+1093,1275,"M.E.S. College Of Arts,  Commerce & Science",India,"15th Cross, Professor MPL Sastry Road, Malleshwaram",1956.0,B.Sc.,"['computer science', 'mathematics', 'statistics']",3.0
+1094,1276,"M.E.S. College Of Arts,  Commerce & Science",India,"15th Cross, Professor MPL Sastry Road, Malleshwaram",1956.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1095,1277,Maharani Laxmi Ammanni College,India,"Malleshwaram, 18th Cross",1972.0,B.C.A.,['computer applications'],3.0
+1096,1278,Maharani Laxmi Ammanni College,India,"Malleshwaram, 18th Cross",1972.0,B.Sc.,"['physics', 'chemistry', 'computer science']",3.0
+1097,1279,Maharanis Science College for Women,India,Palace Road,1938.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1098,1280,Maharanis Science College for Women,India,Palace Road,1938.0,B.Sc.,"['computer science', 'mathematics', 'statistics']",3.0
+1099,1281,Maharanis Science College for Women,India,Palace Road,1938.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1100,1282,Maharanis Science College for Women,India,Palace Road,1938.0,M.C.A.,['computer applications'],3.0
+1101,1283,Mount Carmel College (Autonomous),India,Palace Road,1948.0,B.C.A.,['computer applications'],3.0
+1102,1284,Mount Carmel College (Autonomous),India,Palace Road,1948.0,B.Sc.,"['computer science', 'mathematics', 'statistics']",3.0
+1103,1285,Mount Carmel College (Autonomous),India,Palace Road,1948.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1104,1286,Mount Carmel College (Autonomous),India,Palace Road,1948.0,M.C.A.,['computer applications'],3.0
+1105,1287,MS Ramaiah College Of Arts Science & Commerce,India,"Gokula, Msr Nagar, Msrit Post",1994.0,B.C.A.,['computer applications'],3.0
+1106,1288,MS Ramaiah College Of Arts Science & Commerce,India,"Gokula, Msr Nagar, Msrit Post",1994.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1107,1289,N.M.K.R.V. First Grade College For Women,India,"III Block, Jayanagar",1973.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1108,1290,N.M.K.R.V. First Grade College For Women,India,"III Block, Jayanagar",1973.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1109,1291,PES University - Faculty of Engineering,India,"100 Feet Ring Road, BSK III Stage",1972.0,B.C.A.,['computer applications'],3.0
+1110,1292,PES University - Faculty of Engineering,India,"100 Feet Ring Road, BSK III Stage",1972.0,M.C.A.,['computer applications'],3.0
+1111,1293,"Presidency College, Bangalore",Bangalore,"33/2 - C&D, Hebbal Kempapura, Hebbal",2000.0,B.C.A.,['computer applications'],3.0
+1112,1294,"Presidency College, Bangalore",Bangalore,"33/2 - C&D, Hebbal Kempapura, Hebbal",2000.0,M.C.A.,['computer applications'],3.0
+1113,1295,Rai Technology University,India,"11th Mile Gallu, Doddaballapur - Nelamangala Road, Kadanur(Post), Doddaballapur Taluk",2013.0,B.C.A.,['computer applications'],3.0
+1114,1296,Rajarajeswari College of Engineering,India,"Ramo Halli Cross, Mysore Road, Kumbalagodu",2006.0,M.C.A.,['computer applications'],3.0
+1115,1297,RBANMS First Grade College,India,12 Annaswamy Mudaliar Road,1983.0,B.C.A.,['computer applications'],3.0
+1116,1298,REVA Institute of Science & Management,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2002.0,B.C.A.,['computer applications'],3.0
+1117,1299,REVA Institute of Technology & Management,India,"Rukmini Knowledge Park, Kattigenahalli, Yelahanka",2004.0,M.C.A.,['computer applications'],3.0
+1118,1300,Sambhram Institute of Technology,India,"MS Palya, Via Jalahalli East",2001.0,M.C.A.,['computer applications'],3.0
+1119,1301,School of Sciences - Christ Univerity,India,"Dharmaram College Post, Hosur Road",1990.0,B.C.A.,['computer applications'],3.0
+1120,1302,School of Sciences - Christ Univerity,India,"Dharmaram College Post, Hosur Road",1990.0,B.Sc.,"['computer science', 'mathematics']",3.0
+1121,1303,School of Sciences - Christ Univerity,India,"Dharmaram College Post, Hosur Road",1990.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1122,1304,School of Sciences - Christ Univerity,India,"Dharmaram College Post, Hosur Road",1990.0,B.Sc.,"['computer science', 'mathematics', 'statistics']",3.0
+1123,1305,School of Sciences - Christ Univerity,India,"Dharmaram College Post, Hosur Road",1990.0,B.Sc.,"['computer science', 'statistics']",3.0
+1124,1306,School of Sciences - Christ Univerity,India,"Dharmaram College Post, Hosur Road",1990.0,M.C.A.,['computer applications'],3.0
+1125,1307,Seshadripuram College,India,"No. 27, Nagappa Street, Seshadripuram",1999.0,B.C.A.,['computer applications'],3.0
+1126,1308,Seshadripuram College,India,"No. 27, Nagappa Street, Seshadripuram",1999.0,B.Sc.,"['computer science', 'mathematics', 'statistics']",3.0
+1127,1309,Seshadripuram First Grade College,India,"Site No.26, Yelahanka New Town",1992.0,B.C.A.,['computer applications'],3.0
+1128,1310,Sindhi College,India,"33/2B, Kempapura, Hebbal",2002.0,B.C.A.,['computer applications'],3.0
+1129,1311,Sindhi College,India,"33/2B, Kempapura, Hebbal",2002.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1130,1312,Sivananda Sarma Memorial RV College,India,"36th Cross, 26th Main, 4th T Block, Jayanagar",1984.0,B.C.A.,['computer applications'],3.0
+1131,1313,SJR College For Women,India,"Rajajinagar, 4M  Block, 59th Cross",1994.0,B.C.A.,['computer applications'],3.0
+1132,1314,SJR College For Women,India,"Rajajinagar, 4M  Block, 59th Cross",1994.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1133,1315,Soundarya Institute of Management & Science,India,"Soundaryanagar, Sidedahalli, Nagasandra Post",2007.0,B.C.A.,['computer applications'],3.0
+1134,1316,St. Claret College (Autonomous),India,"MES Ring Road, Jalahalli",2005.0,B.C.A.,['computer applications'],3.0
+1135,1317,St. Claret College (Autonomous),India,"MES Ring Road, Jalahalli",2005.0,B.Sc.,"['computer science', 'mathematics', 'statistics']",3.0
+1136,1318,St. Claret College (Autonomous),India,"MES Ring Road, Jalahalli",2005.0,M.C.A.,['computer applications'],3.0
+1137,1319,St. Francis de Sales College,India,Electronics City,2004.0,B.C.A.,['computer applications'],3.0
+1138,1320,St. Francis de Sales College,India,Electronics City,2004.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1139,1321,"St. George College of Management, Science & Nursing",India,"OMBR Layout, 3rd Main, 4th Cross, Banasawadi",1998.0,B.C.A.,['computer applications'],3.0
+1140,1322,"St. George College of Management, Science & Nursing",India,"OMBR Layout, 3rd Main, 4th Cross, Banasawadi",1998.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1141,1323,St. Josephs University - School of Information Technology,India,36 Lalbagh Road,1882.0,B.C.A.,['computer applications'],3.0
+1142,1324,St. Josephs University - School of Information Technology,India,36 Lalbagh Road,1882.0,B.C.A.,['computer applications'],3.0
+1143,1325,St. Josephs University - School of Information Technology,India,36 Lalbagh Road,1882.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1144,1326,St. Josephs University - School of Information Technology,India,36 Lalbagh Road,1882.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1145,1327,St. Josephs University - School of Information Technology,India,36 Lalbagh Road,1882.0,M.Sc.,['computer science'],2.0
+1146,1328,Surana College,India,"No. 16, South End Apartment, 16, S End Rd, Basavanagudi",1995.0,B.C.A.,['computer applications'],3.0
+1147,1329,Surana College,India,"No. 16, South End Apartment, 16, S End Rd, Basavanagudi",1995.0,B.Sc.,"['computer science', 'mathematics', 'statistics']",3.0
+1148,1330,Surana College,India,"No. 16, South End Apartment, 16, S End Rd, Basavanagudi",1995.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1149,1331,Surana College (Peenya),India,"5th Main, Industrial Suburb, Peenya II Stage",2017.0,B.C.A.,['computer applications'],3.0
+1150,1332,T. John College,India,"No. 88/1, Gottigere  Bannerghatta Road",1993.0,B.C.A.,['computer applications'],3.0
+1151,1333,Teachers Academy Group of Institutions (Temporarily Closed),India,"#198/1 (18), Teachers Academy Circle, HBR Layout, 2nd Block, Hennur Main Road, Kalyan Nagar",2004.0,M.C.A.,['computer applications'],3.0
+1152,1334,The National College,India,"36th B Cross, 2nd Main, 7th Block, Jayanagar",1965.0,B.C.A.,['computer applications'],3.0
+1153,1335,The National College,India,"36th B Cross, 2nd Main, 7th Block, Jayanagar",1965.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1154,1336,The National College,India,"36th B Cross, 2nd Main, 7th Block, Jayanagar",1965.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1155,1337,The National Degree College,India,"Pampa Mahakavi Road, Basavanagudi",1945.0,B.C.A.,['computer applications'],3.0
+1156,1338,The National Degree College,India,"Pampa Mahakavi Road, Basavanagudi",1945.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1157,1339,The National Degree College,India,"Pampa Mahakavi Road, Basavanagudi",1945.0,M.Sc.,['computer science'],2.0
+1158,1340,The Oxford College of Engineering,India,"10th Milestone, Bommanahalli, Hosur Road",2000.0,M.C.A.,['computer applications'],3.0
+1159,1341,The Oxford College of Science,India,"No.32, 17th B Main, Sector IV, HSR Layout",1994.0,B.C.A.,['computer applications'],3.0
+1160,1342,The Oxford College of Science,India,"No.32, 17th B Main, Sector IV, HSR Layout",1994.0,B.Sc.,"['computer science', 'mathematics', 'electronics']",3.0
+1161,1343,The Oxford College of Science,India,"No.32, 17th B Main, Sector IV, HSR Layout",1994.0,B.Sc.,"['computer science', 'mathematics', 'statistics']",3.0
+1162,1344,The Oxford College of Science,India,"No.32, 17th B Main, Sector IV, HSR Layout",1994.0,B.Sc.,"['physics', 'mathematics', 'computer science']",3.0
+1163,1345,The Oxford College of Science,India,"No.32, 17th B Main, Sector IV, HSR Layout",1994.0,M.C.A.,['computer applications'],3.0
+1164,1346,The Oxford College of Science,India,"No.32, 17th B Main, Sector IV, HSR Layout",1994.0,M.Sc.,['computer science'],2.0
